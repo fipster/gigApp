@@ -12,12 +12,13 @@
     let uniqueSources = [];
     let lineupBands = new Map(); // lineupKey -> Set of every band playing that date+venue+city+country
     let attendedBands = new Set();
+    let bandCategories = new Map();
     let WINDOW_TO;
 
     function lineupKey(s) { return `${s.date}|${s.venue}|${s.city}|${s.country}`; }
 
     // minimal RFC4180-ish CSV parser (quoted fields, embedded commas, "" escapes) --
-    // just enough to read artists.csv's attended flag, no need for a library
+    // just enough to read artists.csv's attended/category columns, no need for a library
     function parseCsv(text) {
       const rows = [];
       let row = [], field = "", inQuotes = false;
@@ -63,11 +64,12 @@
       const artistHeader = artistRows[0] || [];
       const nameIdx = artistHeader.indexOf("artist_name");
       const attendedIdx = artistHeader.indexOf("attended");
-      if (nameIdx !== -1 && attendedIdx !== -1) {
+      const categoryIdx = artistHeader.indexOf("category");
+      if (nameIdx !== -1) {
         artistRows.slice(1).forEach(row => {
-          if ((row[attendedIdx] || "").trim().toUpperCase() === "TRUE") {
-            attendedBands.add((row[nameIdx] || "").trim());
-          }
+          const name = (row[nameIdx] || "").trim();
+          if ((row[attendedIdx] || "").trim().toUpperCase() === "TRUE") attendedBands.add(name);
+          bandCategories.set(name, (row[categoryIdx] || "").trim());
         });
       }
 
@@ -165,6 +167,7 @@
     let sourceSelection = new Set();
     let activeOrigins = new Set();
     let activePriorities = new Set();
+    let activeCategories = new Set();
     let excludeFest = false;
     let excludeUK = false;
     let cityMode = "include";
@@ -578,6 +581,7 @@
       }
       if (activeOrigins.size > 0) list = list.filter(s => hasDirectForSelection(s));
       if (activePriorities.size > 0) list = list.filter(s => activePriorities.has(s.priority));
+      if (activeCategories.size > 0) list = list.filter(s => activeCategories.has(bandCategories.get(s.band)));
       return list;
     }
 
@@ -895,7 +899,7 @@
       sourceFacet.reset();
       cityFacet.reset();
 
-      // festivals + origins + priority
+      // festivals + origins + priority + category
       excludeFest = false;
       document.getElementById('excludeFest').checked = false;
       excludeUK = false;
@@ -904,6 +908,8 @@
       document.querySelectorAll('.chip[data-filter="origin"]').forEach(c => c.classList.remove('active'));
       activePriorities.clear();
       document.querySelectorAll('.chip[data-filter="priority"]').forEach(c => c.classList.remove('active'));
+      activeCategories.clear();
+      document.querySelectorAll('.chip[data-filter="category"]').forEach(c => c.classList.remove('active'));
 
       // dates
       document.getElementById('datePreset').value = "all";
@@ -953,10 +959,19 @@
       });
     });
 
+    document.querySelectorAll('.chip[data-filter="category"]').forEach(chip => {
+      chip.addEventListener('click', () => {
+        chip.classList.toggle('active');
+        const value = chip.dataset.value;
+        if (activeCategories.has(value)) activeCategories.delete(value); else activeCategories.add(value);
+        render();
+      });
+    });
+
     document.getElementById('excludeFest').addEventListener('change', (e) => { excludeFest = e.target.checked; render(); });
     document.getElementById('excludeUK').addEventListener('change', (e) => { excludeUK = e.target.checked; render(); });
 
-    // last date among shows matching the current non-date filters (band/source/city/origin/fest/priority)
+    // last date among shows matching the current non-date filters (band/source/city/origin/fest/priority/category)
     function filteredMaxDate() {
       return getFilteredList("date").reduce((max, s) => s.date > max ? s.date : max, WINDOW_FROM);
     }
