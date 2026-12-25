@@ -108,7 +108,9 @@ SOURCE_PRIORITY = {"Skene": 0, "Bandsintown": 1, "Ticketmaster": 2, "Songkick": 
 def resolve_same_date_conflicts(shows):
     # a band can't play two real shows on the same date, so if sources
     # disagree (different city/venue for the same band+date), keep only
-    # the highest-priority source's entry and drop the rest
+    # the highest-priority source's entry and drop the rest. An entry with
+    # a city always beats one without, whatever the source: scrapers keep
+    # shows with a blank city, and those must not displace a complete entry
     groups = defaultdict(list)
     for s in shows:
         groups[(normalize_band(s["band"]), s["date"])].append(s)
@@ -118,7 +120,7 @@ def resolve_same_date_conflicts(shows):
         if len(group) == 1:
             resolved.append(group[0])
             continue
-        group.sort(key=lambda s: SOURCE_PRIORITY.get(s.get("source"), 99))
+        group.sort(key=lambda s: (not normalize_city(s["city"]), SOURCE_PRIORITY.get(s.get("source"), 99)))
         resolved.append(group[0])
         dropped.append((group[0], group[1:]))
 
@@ -149,6 +151,8 @@ def resolve_festival_duplicates(shows):
     # expected" caveat as the rest of this pipeline.
     by_group = defaultdict(list)
     for i, s in enumerate(shows):
+        if not normalize_city(s["city"]):
+            continue  # two unknown cities aren't evidence of the same city
         key = (normalize_band(s["band"]), _fold_city_for_matching(normalize_city(s["city"])), s["country"])
         by_group[key].append(i)
 

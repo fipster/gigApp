@@ -456,9 +456,15 @@ def run_stage2(queue, merged, existing_by_key, city_country_cache, artist_status
                 continue
 
             artist_new = 0
+            no_location = []
             for item in items:
                 venue, city = parse_venue_city(item.get("venueCity") or "")
                 if not city:
+                    # no city here means the whole location text is empty: no
+                    # venue either, and no country to check against the region
+                    # allowlist. Reported below instead of saved -- if Spotify's
+                    # page layout changes, EVERY concert worldwide looks like this
+                    no_location.append(item)
                     continue
                 country_code = resolve_country_from_city(city, city_country_cache)
                 if not country_code or country_code not in common.ALLOWED_COUNTRIES:
@@ -480,6 +486,11 @@ def run_stage2(queue, merged, existing_by_key, city_country_cache, artist_status
                 new_count += 1
 
             print(f"  [{i}/{len(queue)}] {artist} — {len(items)} concert(s) total, {artist_new} new show(s)")
+            if no_location:
+                dates = ", ".join((item.get("iso") or "")[:10] or "no date" for item in no_location)
+                artist_id = artist_uri.split(":")[-1]
+                print(f"    {len(no_location)} without any location, check by hand: {dates} "
+                      f"-- https://open.spotify.com/artist/{artist_id}/concerts")
         browser.close()
 
     return new_count

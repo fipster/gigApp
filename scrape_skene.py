@@ -28,7 +28,9 @@ Estonia-domestic shows. For anything else (a region label like
 ESTONIAN_COUNTRY_NAMES maps the country part to an ISO code. An event
 whose country can't be confidently resolved this way is skipped rather
 than guessed at, same principle as the other scrapers' country
-fallbacks (e.g. scrape_fienta.py's address parsing).
+fallbacks (e.g. scrape_fienta.py's address parsing). A known country with
+no city is kept with a blank city -- check_data.py flags those so they
+can be filled in by hand.
 """
 
 import json
@@ -78,10 +80,10 @@ def resolve_location(entry):
     if city_category in ("Tallinn", "Tartu"):
         return city_category, "EE"
 
-    linn = entry.get("linn") or ""
-    if "," not in linn:
-        return None, None
-    city_part, _, country_part = linn.rpartition(",")
+    # with no comma, rpartition leaves city_part empty and puts the whole
+    # text in country_part -- so a bare country name ("Norra") resolves with
+    # a blank city, while a bare city name still has no known country
+    city_part, _, country_part = (entry.get("linn") or "").rpartition(",")
     country_code = ESTONIAN_COUNTRY_NAMES.get(country_part.strip().lower())
     if not country_code:
         return None, None
@@ -97,7 +99,7 @@ def to_show(artist, entry):
         return None
 
     city, country_code = resolve_location(entry)
-    if not city or not country_code or country_code not in common.ALLOWED_COUNTRIES:
+    if not country_code or country_code not in common.ALLOWED_COUNTRIES:
         return None
 
     url = entry.get("ou") or entry.get("pu") or entry.get("su") or ""

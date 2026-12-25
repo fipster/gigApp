@@ -11,6 +11,7 @@ Run with: python -m unittest test_shows_common.py
 
 import unittest
 
+import scrape_skene
 import shows_common as common
 
 
@@ -151,6 +152,17 @@ class ResolveSameDateConflictsTests(unittest.TestCase):
         resolved, dropped = common.resolve_same_date_conflicts([unranked, ranked])
         self.assertEqual(resolved, [ranked])
 
+    def test_entry_with_city_beats_blank_city_from_higher_priority_source(self):
+        blank = self.make_show("Skene", city="")  # priority 0, highest
+        complete = self.make_show("Songkick")
+        resolved, dropped = common.resolve_same_date_conflicts([blank, complete])
+        self.assertEqual(resolved, [complete])
+
+    def test_lone_blank_city_entry_is_kept(self):
+        shows = [self.make_show("Skene", city="")]
+        resolved, dropped = common.resolve_same_date_conflicts(shows)
+        self.assertEqual(resolved, shows)
+
     def test_no_conflict_across_different_bands(self):
         a = self.make_show("Bandsintown", band="Protomartyr")
         b = self.make_show("Songkick", band="Dry Cleaning")
@@ -206,6 +218,31 @@ class ResolveFestivalDuplicatesTests(unittest.TestCase):
         b = self.make_show("Songkick", "2026-08-07", city="Grottaglie", fest=None)
         resolved, dropped = common.resolve_festival_duplicates([a, b])
         self.assertEqual(len(resolved), 2)
+
+    def test_blank_cities_do_not_merge_with_each_other(self):
+        a = self.make_show("Bandsintown", "2026-08-06", city="", fest="FESTIVAL")
+        b = self.make_show("Songkick", "2026-08-07", city="", fest=None)
+        resolved, dropped = common.resolve_festival_duplicates([a, b])
+        self.assertEqual(len(resolved), 2)
+
+
+class SkeneLocationTests(unittest.TestCase):
+    def test_city_and_country(self):
+        self.assertEqual(scrape_skene.resolve_location({"c": "Põhjamaad", "linn": "Bergen, Norra"}), ("Bergen", "NO"))
+
+    def test_estonian_city_category(self):
+        self.assertEqual(scrape_skene.resolve_location({"c": "Tallinn"}), ("Tallinn", "EE"))
+
+    def test_country_without_city_is_kept_with_blank_city(self):
+        for linn in ("Norra", ", Norra"):
+            entry = {"c": "Põhjamaad", "linn": linn, "d": "2999-01-01"}
+            show = scrape_skene.to_show("Protomartyr", entry)
+            self.assertEqual((show["city"], show["country"]), ("", "NO"))
+
+    def test_unknown_country_is_still_skipped(self):
+        for linn in ("", "Bergen", "Bergen, Atlantis"):
+            entry = {"c": "Euroopa", "linn": linn, "d": "2999-01-01"}
+            self.assertIsNone(scrape_skene.to_show("Protomartyr", entry))
 
 
 if __name__ == "__main__":
