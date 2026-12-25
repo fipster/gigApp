@@ -11,11 +11,12 @@ secrets in tracked files (see **Setup** below for where the real ones live).
 Python dependencies (no `requirements.txt` yet -- install by hand):
 
 ```
-pip install python-dotenv playwright
+pip install python-dotenv playwright ytmusicapi
 playwright install chromium
 ```
 
-`python-dotenv` is used by `scrape_ticketmaster.py` and `scrape_bandsintown.py`.
+`python-dotenv` is used by `scrape_ticketmaster.py`, `scrape_bandsintown.py`
+and `sync_artists.py`; `ytmusicapi` by `sync_artists.py` only.
 `playwright` (+ its Chromium binary) is used by `scrape_spotify.py`'s stage 2
 only -- see that file's docstring for why a real browser engine is needed
 there instead of a plain HTTP request.
@@ -25,6 +26,7 @@ Create a `.env` file in the repo root (gitignored) with:
 ```
 TICKETMASTER_API_KEY=...   # https://developer.ticketmaster.com
 APIFY_API_TOKEN=...        # https://apify.com -- runs the Bandsintown actor
+YTMUSIC_PLAYLISTS=...      # Unlisted YouTube Music playlist links, separated by spaces
 ```
 
 Everything else either needs no key (Fienta, Songkick, Skene,
@@ -42,6 +44,15 @@ fills in flight info. This is the normal way to refresh `shows.json`; see
 run's full console output is also saved to `logs/run_scrapers_<timestamp>.log`
 (gitignored) via `shows_common.tee_stdout_to_log()`, so it's still
 reviewable after the terminal closes.
+
+**Artist list**: `python sync_artists.py` (`--dry-run` to preview) adds new
+artists to `artists.csv` from the YouTube Music playlists linked in
+`YTMUSIC_PLAYLISTS`, tagging them per `ytmusic_sources.json`. It only adds:
+hand-edited columns are never changed and no row is removed. The biweekly
+GitHub Actions job runs it right before the scrapers (with the links in a
+repository secret of the same name) and commits `artists.csv` along with
+`shows.json`; it isn't part of `run_scrapers.py`, so run it yourself before a
+local scrape.
 
 **A single source**: run any `scrape_<source>.py` directly. Useful for
 testing one source or re-running just the paid one on its own.
@@ -63,8 +74,9 @@ config in `.claude/launch.json`).
 against the schema/vocabulary the rest of the project assumes (run it
 after hand-editing `artists.csv` -- it catches exactly the kind of
 cross-column mistake that's happened before). `python -m unittest
-test_shows_common.py` runs unit tests for the dedup/matching logic in
-`shows_common.py`. Neither makes network calls.
+test_shows_common.py test_sync_artists.py` runs unit tests for the
+dedup/matching logic in `shows_common.py` and the artist sync. Neither makes
+network calls.
 
 ## Data model
 

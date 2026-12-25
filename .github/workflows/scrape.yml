@@ -53,12 +53,21 @@ jobs:
       - name: Install dependencies
         if: steps.parity.outputs.run == 'true'
         run: |
-          pip install python-dotenv playwright
+          pip install python-dotenv playwright ytmusicapi
           playwright install --with-deps chromium
 
       - name: Snapshot shows.json before scraping
         if: steps.parity.outputs.run == 'true'
         run: cp shows.json shows.before.json
+
+      # a failure here (e.g. a playlist set back to Private) shouldn't cost
+      # the scrape: it still runs, on whatever artists.csv has
+      - name: Add new artists from YouTube Music playlists
+        if: steps.parity.outputs.run == 'true'
+        continue-on-error: true
+        env:
+          YTMUSIC_PLAYLISTS: ${{ secrets.YTMUSIC_PLAYLISTS }}
+        run: python sync_artists.py
 
       - name: Run scrapers
         if: steps.parity.outputs.run == 'true'
@@ -98,11 +107,11 @@ jobs:
           from: gigApp bot <${{ secrets.SMTP_USERNAME }}>
           html_body: file://new_shows.txt
 
-      - name: Commit and push updated shows.json
+      - name: Commit and push updated shows.json and artists.csv
         if: steps.parity.outputs.run == 'true'
         run: |
           git config user.name "gigapp-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add shows.json
+          git add shows.json artists.csv
           git diff --cached --quiet || git commit -m "Automated biweekly scrape run"
           git push

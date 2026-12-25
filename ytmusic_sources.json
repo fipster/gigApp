@@ -1,0 +1,7 @@
+{
+  "_comment": "Starting category/priority (same vocabulary as artists.csv) for artists sync_artists.py ADDS from each YouTube Music playlist, keyed by the playlist's exact name. Rows already in artists.csv never have theirs changed. A playlist not listed here still syncs, its artists just start untagged. An artist found in several playlists takes the tags of the first one here. The playlist links themselves are NOT here, since this file is public: see YTMUSIC_PLAYLISTS in sync_artists.py's docstring.",
+  "bestEST": {"priority": "est"},
+  "tasasem teknohõng": {"category": "DJ"},
+  "electro": {"category": "DJ"},
+  "post punkish": {"priority": "2"}
+}
