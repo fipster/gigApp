@@ -94,9 +94,9 @@ class MergeTests(unittest.TestCase):
         self.assertEqual(added, [rows[1]])
 
     def test_existing_artist_keeps_hand_edited_columns(self):
-        rows = [row("AHAB", "metall", "FALSE", "TRUE", "est", "1", "TRUE", "Berlin")]
+        rows = [row("AHAB", "metall", "FALSE", "TRUE", "est", "top", "TRUE", "Berlin")]
         added, updated = sync.merge(rows, [("nikumuss", {"category": "electro", "priority": "2"}, ["Ahab"])])
-        self.assertEqual(rows, [row("AHAB", "metall; nikumuss", "FALSE", "TRUE", "est", "1", "TRUE", "Berlin")])
+        self.assertEqual(rows, [row("AHAB", "metall; nikumuss", "FALSE", "TRUE", "est", "top", "TRUE", "Berlin")])
         self.assertEqual((added, updated), ([], rows))
 
     def test_existing_artist_gets_blank_category_but_not_priority(self):
@@ -108,7 +108,7 @@ class MergeTests(unittest.TestCase):
     def test_artist_in_several_lists_is_added_once_with_first_non_blank_tags(self):
         rows = []
         added, updated = sync.merge(rows, [("funk", {"category": "", "priority": ""}, ["Air"]), ("nikumuss", {"priority": "2"}, ["Air"]),
-                                            ("electro", {"category": "electro", "priority": "1"}, ["Air"])])
+                                            ("electro", {"category": "electro", "priority": "est"}, ["Air"])])
         self.assertEqual(rows, [row("Air", "funk; nikumuss; electro", category="electro", priority="2")[:6]])
         self.assertEqual((len(added), updated), (1, []))
 
@@ -162,7 +162,7 @@ class MainTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             csv_path, sources_path = os.path.join(d, "artists.csv"), os.path.join(d, "sources.json")
             header = "artist_name,playlist,active,ignore,category,priority,attended,visited\r\n"
-            before = (header + '"Tyler, The Creator",,,,,1,,\r\n').encode()
+            before = (header + '"Tyler, The Creator",,,,,top,,\r\n').encode()
             with open(csv_path, "wb") as f:
                 f.write(before)
             with open(sources_path, "w", encoding="utf-8") as f:
@@ -189,7 +189,7 @@ class MainTests(unittest.TestCase):
             [link("A"), link("B")])
         self.assertEqual(code, 0)
         self.assertEqual(after.decode().split("\r\n")[1:], [
-            "Bicep,electro,,,electro,,,", "Räpina,räps,,,,,,", '"Tyler, The Creator",räps,,,,1,,', ""])
+            "Bicep,electro,,,electro,,,", "Räpina,räps,,,,,,", '"Tyler, The Creator",räps,,,,top,,', ""])
 
     def test_tags_follow_config_order_not_link_order(self):
         lists = {"A": ("untagged", [track("Air")]), "B": ("electro", [track("Air")]), "C": ("bestEST", [track("Air")])}
@@ -200,7 +200,7 @@ class MainTests(unittest.TestCase):
         lists = {"A": ("funk", [track("Fela Kuti"), track("Hoodie", "James K"), track("Bicep"), track("Tyler, The Creator", "Guest")])}
         _, _, after, out = self.run_main(lists, [link("A")], ended=("Fela Kuti", "Tyler, The Creator"))
         self.assertEqual(after.decode().split("\r\n")[1:], [
-            "Bicep,funk,,,,,,", "Fela Kuti,funk,,TRUE,,,,", "Hoodie,funk,,TRUE,,,,", '"Tyler, The Creator",funk,,,,1,,', ""])
+            "Bicep,funk,,,,,,", "Fela Kuti,funk,,TRUE,,,,", "Hoodie,funk,,TRUE,,,,", '"Tyler, The Creator",funk,,,,top,,', ""])
         self.assertIn("3 new artist(s), 2 of them ignored", out)
         self.assertEqual(self.looked_up, ["Fela Kuti", "Bicep"])  # not collaborations, not existing artists
 
@@ -221,9 +221,10 @@ class MainTests(unittest.TestCase):
         self.assertNotIn("PRIVATE", out)
 
     def test_unknown_tag_stops_before_writing(self):
-        code, before, after, _ = self.run_main({"A": ("electro", [track("Bicep")])}, [link("A")], sources='{"electro": {"category": "DJ"}}')
-        self.assertIn("'electro' has a value that isn't allowed", code)
-        self.assertEqual(after, before)
+        for tag in ('{"category": "DJ"}', '{"priority": "top"}'):  # top is reserved for setting by hand
+            code, before, after, _ = self.run_main({"A": ("electro", [track("Bicep")])}, [link("A")], sources=f'{{"electro": {tag}}}')
+            self.assertIn("'electro' has a value that isn't allowed", code)
+            self.assertEqual(after, before)
 
     def test_no_links_configured(self):
         code, before, after, _ = self.run_main({}, [])

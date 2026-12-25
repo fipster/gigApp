@@ -29,7 +29,7 @@ import shows_common as common
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-VALID_PRIORITIES = {"", "1", "2", "est"}
+VALID_PRIORITIES = {"", "top", "2", "est"}
 VALID_CATEGORIES = {"", "est", "electro", "punkish", "räps"}
 REQUIRED_SHOW_FIELDS = ("band", "date", "city", "country", "venue")
 

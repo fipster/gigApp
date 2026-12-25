@@ -2176,7 +2176,7 @@
       "hub_city": "London"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Gilla Band",
@@ -5006,7 +5006,7 @@
       "hub_city": "Leeds"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Do Nothing",
@@ -5703,7 +5703,7 @@
       "hub_city": "Copenhagen"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Cage The Elephant",
@@ -6137,7 +6137,7 @@
       "hub_city": "Malmö"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Chat Pile",
@@ -6596,7 +6596,7 @@
       "hub_city": "Leeds"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Show Me The Body",
@@ -6947,7 +6947,7 @@
       "hub_city": "Glasgow"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Show Me The Body",
@@ -7234,7 +7234,7 @@
       "hub_city": "Audenshaw"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Roni Size",
@@ -7695,7 +7695,7 @@
       "hub_city": "Bristol"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Rosalie Cunningham",
@@ -8113,7 +8113,7 @@
       "hub_city": "London"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Rosalie Cunningham",
@@ -8261,7 +8261,7 @@
       "hub_city": "London"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "BODEGA",
@@ -8654,7 +8654,7 @@
       "hub_city": "Lille"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Rosalie Cunningham",
@@ -9017,7 +9017,7 @@
       "hub_city": "Paris"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Rosalie Cunningham",
@@ -9377,7 +9377,7 @@
       "hub_city": "Brussels"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Rosalie Cunningham",
@@ -9881,7 +9881,7 @@
       "hub_city": "Amsterdam"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "СОЮЗ",
@@ -10101,7 +10101,7 @@
       "hub_city": "Hamburg"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Rosalie Cunningham",
@@ -10406,7 +10406,7 @@
       "hub_city": "Copenhagen"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Rosalie Cunningham",
@@ -11053,7 +11053,7 @@
       "hub_city": "Berlin"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Rosalie Cunningham",
@@ -11420,7 +11420,7 @@
       "hub_city": "Leipzig"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Rosalie Cunningham",
@@ -11700,7 +11700,7 @@
       "hub_city": "Prague"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Rush",
@@ -19699,7 +19699,7 @@
       "hub_city": "The Hague"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Widowspeak",
@@ -30178,7 +30178,7 @@
       "hub_city": "Vilnius"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Gray",
@@ -30618,7 +30618,7 @@
       "hub_city": "Warsaw"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Four Tet",
@@ -31031,7 +31031,7 @@
       "hub_city": "Brussels"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Pond",
@@ -31190,7 +31190,7 @@
       "hub_city": "Zagreb"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Smashing Pumpkins",
@@ -31752,7 +31752,7 @@
       "hub_city": "Barcelona"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Gilla Band",
@@ -31840,7 +31840,7 @@
       "hub_city": "Barcelona"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Iggy Pop",
@@ -32775,7 +32775,7 @@
       "hub_city": "Paris"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Fuzz",
@@ -33136,7 +33136,7 @@
       "hub_city": "Nantes"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Tame Impala",
@@ -33239,7 +33239,7 @@
       "hub_city": "Toulouse"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Iggy Pop",
@@ -33659,7 +33659,7 @@
       "hub_city": "Manchester"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Queens of the Stone Age",
@@ -33817,7 +33817,7 @@
       "hub_city": "Bergen"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Clutch",
@@ -33896,7 +33896,7 @@
       "hub_city": "Porto"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Igorrr",
@@ -34106,7 +34106,7 @@
       "hub_city": "London"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Pendulum",
@@ -34291,7 +34291,7 @@
       "hub_city": "Bergen"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Bonobo",
@@ -34387,7 +34387,7 @@
       "hub_city": "Hilvarenbeek"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Fulci",
@@ -34762,7 +34762,7 @@
       "hub_city": "Paris"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Roni Size",
@@ -34941,7 +34941,7 @@
       "hub_city": "Luxembourg"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "King Gizzard & The Lizard Wizard",
@@ -35341,7 +35341,7 @@
       "hub_city": "Vienne"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "King Gizzard & The Lizard Wizard",
@@ -35401,7 +35401,7 @@
       "hub_city": "Amsterdam"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Queens of the Stone Age",
@@ -35569,7 +35569,7 @@
       "hub_city": "Nimes"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Iggy Pop",
@@ -35987,7 +35987,7 @@
       "hub_city": "Clisson"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Igorrr",
@@ -36123,7 +36123,7 @@
       "hub_city": "Berlin"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Roni Size",
@@ -36351,7 +36351,7 @@
       "hub_city": "Rome"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "King Gizzard & The Lizard Wizard",
@@ -36480,7 +36480,7 @@
       "hub_city": "Prague"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Roni Size",
@@ -36743,7 +36743,7 @@
       "hub_city": "Milan"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Iggy Pop",
@@ -37528,7 +37528,7 @@
       "hub_city": "Ljubljana"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Roger Waters",
@@ -38449,7 +38449,7 @@
       "hub_city": "Slane"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Pendulum",
@@ -38633,7 +38633,7 @@
       "hub_city": "Slane"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Kool & The Gang",
@@ -38737,7 +38737,7 @@
       "hub_city": "Vienna"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Queens of the Stone Age",
@@ -38845,7 +38845,7 @@
       "hub_city": "Cardiff"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Iggy Pop",
@@ -38981,7 +38981,7 @@
       "hub_city": "Cardiff"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Alice Cooper",
@@ -39357,7 +39357,7 @@
       "hub_city": "Newcastle Upon Tyne"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Igorrr",
@@ -39621,7 +39621,7 @@
       "hub_city": "Newcastle Upon Tyne"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Weyes Blood",
@@ -40031,7 +40031,7 @@
       "hub_city": "Manchester"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Jazzanova",
@@ -40240,7 +40240,7 @@
       "hub_city": "Manchester"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Fontaines D.C.",
@@ -40277,7 +40277,7 @@
       "hub_city": "Manchester"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Kruder & Dorfmeister",
@@ -40386,7 +40386,7 @@
       "hub_city": "Manchester"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Jamiroquai",
@@ -40506,7 +40506,7 @@
       "hub_city": "Glasgow"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Jamiroquai",
@@ -40654,7 +40654,7 @@
       "hub_city": "Glasgow"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Beth Gibbons",
@@ -40715,7 +40715,7 @@
       "hub_city": "Madrid"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Jethro Tull",
@@ -40877,7 +40877,7 @@
       "hub_city": "Albi"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Kraftwerk",
@@ -41091,7 +41091,7 @@
       "hub_city": "London"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "GoGo Penguin",
@@ -41151,7 +41151,7 @@
       "hub_city": "Vitrolles"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Jamiroquai",
@@ -41447,7 +41447,7 @@
       "hub_city": "London"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "alt-J",
@@ -41722,7 +41722,7 @@
       "hub_city": "Markopoulo Mesogeas"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Public Image Limited",
@@ -44735,7 +44735,7 @@
       "hub_city": "Hamburg"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "IDLES",
@@ -44771,7 +44771,7 @@
       "hub_city": "Budapest"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Kerala Dust",
@@ -44937,7 +44937,7 @@
       "hub_city": "Dresden"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Fulci",
@@ -45125,7 +45125,7 @@
       "hub_city": "Budapest"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Fontaines D.C.",
@@ -45149,7 +45149,7 @@
       "hub_city": "Buftea"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Odyssey",
@@ -45209,7 +45209,7 @@
       "hub_city": "Munich"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "AHAB",
@@ -45273,7 +45273,7 @@
       "hub_city": "Berlin"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Gilla Band",
@@ -45345,7 +45345,7 @@
       "hub_city": "Charleville-mézières"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Igorrr",
@@ -45483,7 +45483,7 @@
       "hub_city": "Trondheim"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Men I Trust",
@@ -45632,7 +45632,7 @@
       "hub_city": "Düsseldorf"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Fontaines D.C.",
@@ -45656,7 +45656,7 @@
       "hub_city": "Chur"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Meshuggah",
@@ -45792,7 +45792,7 @@
       "hub_city": "BORDEAUX"
     },
     "note": "",
-    "priority": "1"
+    "priority": "top"
   },
   {
     "band": "Meshuggah",

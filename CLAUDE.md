@@ -93,7 +93,8 @@ priority`.
   `VALID_CATEGORIES` in `check_data.py`. Drives the category filter chips in
   `index.html`/`app.js`, which read it straight from `artists.csv` -- a new
   category also needs its own chip there.
-- `priority`: `1` (highest), `2`, `est` (Estonian-scene artists), or blank.
+- `priority`: `top` (highest, only ever set by hand), `2`, `est` (Estonian-scene
+  artists), or blank.
   Drives the priority filter chips and list/weekly-view highlighting in
   `app.js`.
 

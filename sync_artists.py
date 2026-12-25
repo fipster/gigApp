@@ -69,6 +69,9 @@ SOURCES_JSON = "ytmusic_sources.json"
 
 COL_NAME, COL_PLAYLIST, COL_ACTIVE, COL_IGNORE, COL_CATEGORY, COL_PRIORITY = range(6)
 
+# priority "top" is only ever set by hand in artists.csv
+PLAYLIST_PRIORITIES = VALID_PRIORITIES - {"top"}
+
 # songs (ATV) and official music videos (OMV). On anything else the "artist"
 # is just the uploading channel -- including deleted videos, which have no
 # type at all. A song that's merely unavailable has no type either, but
@@ -240,9 +243,9 @@ def main():
     with open(SOURCES_JSON, encoding="utf-8") as f:
         tags = {k.casefold(): v for k, v in json.load(f).items() if not k.startswith("_")}
     for name, tag in tags.items():
-        if tag.get("category", "") not in VALID_CATEGORIES or tag.get("priority", "") not in VALID_PRIORITIES:
+        if tag.get("category", "") not in VALID_CATEGORIES or tag.get("priority", "") not in PLAYLIST_PRIORITIES:
             sys.exit(f"{SOURCES_JSON}: {name!r} has a value that isn't allowed. Category: "
-                     f"{sorted(VALID_CATEGORIES)}, priority: {sorted(VALID_PRIORITIES)}. artists.csv is unchanged.")
+                     f"{sorted(VALID_CATEGORIES)}, priority: {sorted(PLAYLIST_PRIORITIES)}. artists.csv is unchanged.")
 
     sources, solo, problems = fetch_sources(YTMusic(), links, tags, show_skipped=args.dry_run)
     header, rows = load_rows()
