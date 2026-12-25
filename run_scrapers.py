@@ -18,6 +18,7 @@ import scrape_ticketmaster
 import scrape_fienta
 import scrape_songkick
 import scrape_skene
+import scrape_piletilevi
 import scrape_spotify
 import scrape_bandsintown
 import shows_common as common
@@ -28,6 +29,7 @@ FREE_SCRAPERS = [
     scrape_fienta,
     scrape_songkick,
     scrape_skene,
+    scrape_piletilevi,
     scrape_spotify,  # slowest free source (stage 2 drives a real Playwright browser) -- runs last among free sources
 ]
 

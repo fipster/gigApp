@@ -9,8 +9,13 @@ calls needed, so these run fast and belong in any future CI setup.
 Run with: python -m unittest test_shows_common.py
 """
 
+import contextlib
+import io
+import json
 import unittest
+from unittest import mock
 
+import scrape_piletilevi
 import scrape_skene
 import shows_common as common
 
@@ -243,6 +248,83 @@ class SkeneLocationTests(unittest.TestCase):
         for linn in ("", "Bergen", "Bergen, Atlantis"):
             entry = {"c": "Euroopa", "linn": linn, "d": "2999-01-01"}
             self.assertIsNone(scrape_skene.to_show("Protomartyr", entry))
+
+
+class PiletileviTests(unittest.TestCase):
+    """Titles and slugs are real ones from Piletilevi's sitemap (2026-12-25),
+    apart from the made-up support act and "(UK)"."""
+
+    def test_slugify(self):
+        self.assertEqual(scrape_piletilevi.slugify("Fontaines D.C."), "fontaines-d-c")
+        self.assertEqual(scrape_piletilevi.slugify("Mari Jürjens"), "mari-jurjens")
+        # must not become "21"
+        self.assertEqual(scrape_piletilevi.slugify("Юность-21"), "")
+
+    def test_url_matches_whole_words_only(self):
+        url = "https://www.piletilevi.ee/piletid/DOKLT2AYSC/fontaines-d-c-kalnu-parkas"
+        self.assertTrue(scrape_piletilevi.url_mentions(url, "fontaines-d-c"))
+        self.assertFalse(scrape_piletilevi.url_mentions(url, "fontaine"))
+
+    def test_title_naming_the_artist(self):
+        for title, artist in (("Morcheeba", "Morcheeba"),
+                              ("FONTAINES D.C. | Kalnų parkas", "Fontaines D.C."),
+                              ("Morcheeba (UK) + Support", "Morcheeba")):
+            self.assertTrue(scrape_piletilevi.title_names_artist(title, artist), title)
+
+    def test_title_merely_containing_the_name(self):
+        for title, artist in (("Chicago Blues Brothers", "Chicago"),
+                              ("Dorian Gray portree", "Gray"),
+                              ("Philip Glass, Max Richter, Ludovico Einaudi. Tribuutkontsert", "Philip Glass")):
+            self.assertFalse(scrape_piletilevi.title_names_artist(title, artist), title)
+
+    def make_event(self, **overrides):
+        event = {"@type": "Event", "name": "Morcheeba", "startDate": "2999-04-20T19:00:00+03:00",
+                 "eventStatus": "https://schema.org/EventScheduled",
+                 "location": {"name": "Alexela Kontserdimaja, Tallinn",
+                              "address": {"addressLocality": "Tallinn", "addressCountry": "EE"}}}
+        event.update(overrides)
+        return event
+
+    def run_main(self, site):
+        """Runs the scraper against {url: html}; returns (urls fetched, shows saved)."""
+        fetched, saved = [], []
+        with mock.patch.object(scrape_piletilevi, "fetch", lambda url: fetched.append(url) or site[url]), \
+             mock.patch.object(scrape_piletilevi, "load_sitemap_urls", lambda: [u for u in site if "/series/" in u]), \
+             mock.patch.object(scrape_piletilevi, "REQUEST_DELAY", 0), \
+             mock.patch.object(common, "load_artists", lambda: ["Morcheeba"]), \
+             mock.patch.object(common, "load_shows", lambda: []), \
+             mock.patch.object(common, "load_artist_status", lambda: {}), \
+             mock.patch.object(common, "save_shows", lambda shows: saved.extend(shows) or shows), \
+             contextlib.redirect_stdout(io.StringIO()):
+            scrape_piletilevi.main()
+        return fetched, saved
+
+    def test_series_dates_are_followed_only_if_title_names_artist(self):
+        base = scrape_piletilevi.BASE_URL
+        series, event = f"{base}/series/S1/morcheeba", f"{base}/piletid/E1/morcheeba"
+        link = '<a href="/piletid/E1/morcheeba">'
+        event_html = f'<script type="application/ld+json">{json.dumps({"@graph": [self.make_event()]})}</script>'
+
+        fetched, saved = self.run_main({series: f"<title>Morcheeba - Piletilevi</title>{link}", event: event_html})
+        self.assertEqual(fetched, [series, event])
+        self.assertEqual([(s["band"], s["url"]) for s in saved], [("Morcheeba", event)])
+
+        fetched, saved = self.run_main({series: f"<title>A Morcheeba evening - Piletilevi</title>{link}", event: event_html})
+        self.assertEqual((fetched, saved), ([series], []))
+
+    def test_to_show(self):
+        show = scrape_piletilevi.to_show("Morcheeba", self.make_event(), "u")
+        self.assertEqual((show["date"], show["city"], show["country"], show["venue"]),
+                         ("2999-04-20", "Tallinn", "EE", "Alexela Kontserdimaja"))
+
+    def test_blank_city_is_kept(self):
+        event = self.make_event(location={"name": "Hall", "address": {"addressCountry": "EE"}})
+        self.assertEqual(scrape_piletilevi.to_show("Morcheeba", event, "u")["city"], "")
+
+    def test_cancelled_past_and_out_of_region_are_dropped(self):
+        for overrides in ({"eventStatus": "https://schema.org/EventCancelled"}, {"startDate": "2020-01-01"},
+                          {"location": {"address": {"addressLocality": "Austin", "addressCountry": "US"}}}):
+            self.assertIsNone(scrape_piletilevi.to_show("Morcheeba", self.make_event(**overrides), "u"))
 
 
 if __name__ == "__main__":
