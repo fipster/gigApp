@@ -95,8 +95,8 @@ priority`.
   category also needs its own chip there.
 - `priority`: `top` (highest, only ever set by hand), `2`, `est` (Estonian-scene
   artists), or blank.
-  Drives the priority filter chips and list/weekly-view highlighting in
-  `app.js`.
+  `top` and `2` are highlighted in the list and weekly views (`app.js`); only
+  `top` has a filter chip.
 
 **`shows.json`**: one flat array, each entry `{band, date, city, country,
 venue, fest, source, url, flightTLL, flightRIX, note, priority}`. Deduped
