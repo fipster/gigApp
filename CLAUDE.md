@@ -47,8 +47,10 @@ reviewable after the terminal closes.
 
 **Artist list**: `python sync_artists.py` (`--dry-run` to preview) adds new
 artists to `artists.csv` from the YouTube Music playlists linked in
-`YTMUSIC_PLAYLISTS`, tagging them per `ytmusic_sources.json`. It only adds:
-hand-edited columns are never changed and no row is removed. The biweekly
+`YTMUSIC_PLAYLISTS`, tagging them per `ytmusic_sources.json`. It also fills in
+blank categories on existing rows, but never overwrites a value or removes a row.
+New artists known only from collaborations, or dead/disbanded per MusicBrainz,
+are added with `ignore=TRUE`. The biweekly
 GitHub Actions job runs it right before the scrapers (with the links in a
 repository secret of the same name) and commits `artists.csv` along with
 `shows.json`; it isn't part of `run_scrapers.py`, so run it yourself before a
@@ -86,7 +88,11 @@ priority`.
   `shows_common.load_artists()`) skips the row entirely -- `active=false`
   for "not in the current source playlist," `ignore=true` for "confirmed
   disbanded/inactive" (see `check_artist_status.py`).
-- `category`: `DJ` for DJ sets, otherwise blank.
+- `category`: `est`, `electro`, `punkish`, `räps` or blank. Comes from the
+  artist's playlist via `ytmusic_sources.json`; the allowed values are
+  `VALID_CATEGORIES` in `check_data.py`. Drives the category filter chips in
+  `index.html`/`app.js`, which read it straight from `artists.csv` -- a new
+  category also needs its own chip there.
 - `priority`: `1` (highest), `2`, `est` (Estonian-scene artists), or blank.
   Drives the priority filter chips and list/weekly-view highlighting in
   `app.js`.

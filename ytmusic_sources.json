@@ -1,7 +1,22 @@
 {
-  "_comment": "Starting category/priority (same vocabulary as artists.csv) for artists sync_artists.py ADDS from each YouTube Music playlist, keyed by the playlist's exact name. Rows already in artists.csv never have theirs changed. A playlist not listed here still syncs, its artists just start untagged. An artist found in several playlists takes the tags of the first one here. The playlist links themselves are NOT here, since this file is public: see YTMUSIC_PLAYLISTS in sync_artists.py's docstring.",
-  "bestEST": {"priority": "est"},
-  "tasasem teknohõng": {"category": "DJ"},
-  "electro": {"category": "DJ"},
-  "post punkish": {"priority": "2"}
+  "_comment": "Category/priority sync_artists.py gives artists from each YouTube Music playlist, keyed by the playlist's name (upper/lower case doesn't matter). Allowed, same as artists.csv: category 'est', 'electro', 'punkish', 'räps' or blank (to add another, extend VALID_CATEGORIES in check_data.py); priority '1', '2', 'est' or blank. Category is set on new artists and filled in where it's blank on existing ones; priority is set on new artists only. A value already in artists.csv is never overwritten. For an artist found in several playlists, the first non-blank value from the top wins, separately for category and priority. A playlist not listed here still syncs, its artists just start untagged. The playlist links themselves are NOT here, since this file is public: see YTMUSIC_PLAYLISTS in sync_artists.py's docstring.",
+  "bestEST":                {"category": "est",   "priority": ""},
+  "tasasem teknohõng":      {"category": "electro", "priority": ""},
+  "electro":                {"category": "electro", "priority": ""},
+  "post punkish":           {"category": "punkish",   "priority": ""},
+  "aeglane elekter":        {"category": "electro",   "priority": ""},
+  "funk":                   {"category": "",   "priority": ""},
+  "habibi funk":            {"category": "",   "priority": ""},
+  "jazz funk acid":         {"category": "",   "priority": ""},
+  "klassikaline rokkimine": {"category": "",   "priority": ""},
+  "metall":                 {"category": "",   "priority": ""},
+  "minimalism":             {"category": "",   "priority": ""},
+  "new rock":               {"category": "",   "priority": ""},
+  "nikumuss":               {"category": "",   "priority": ""},
+  "nu jazz rock":           {"category": "",   "priority": ""},
+  "pehmemad indiaanlased":  {"category": "",   "priority": ""},
+  "prügi":                  {"category": "",   "priority": ""},
+  "punk / new wave":        {"category": "punkish",   "priority": ""},
+  "russmuss":               {"category": "",   "priority": ""},
+  "räps":                   {"category": "räps",   "priority": ""}
 }
