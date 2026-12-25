@@ -90,7 +90,7 @@ SOURCE_NAME = "Spotify"
 REQUEST_DELAY = 0.4
 GEO_REQUEST_DELAY = 1.1  # Nominatim policy: stay at/under 1 req/sec
 GEO_CACHE_JSON = "spotify_geo_cache.json"
-GEO_USER_AGENT = "gigApp/1.0 (personal project, contact: vipp@crimson.ee)"
+GEO_USER_AGENT = "gigApp/1.0 (personal project)"
 
 # rough bounding box covering Europe + Middle East + Africa (the regions
 # countries.json's allowlist spans) -- cheap pre-filter to avoid a

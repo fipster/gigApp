@@ -47,7 +47,7 @@ ARTISTS_CSV = "artists.csv"
 SOURCE_NAME = "Skene"
 # deliberately not shows_common.REQUEST_HEADERS -- self-identifying rather
 # than browser-spoofing, appropriate for this site (see module docstring)
-REQUEST_HEADERS = {"User-Agent": "gigApp/1.0 (personal project, contact: vipp@crimson.ee)"}
+REQUEST_HEADERS = {"User-Agent": "gigApp/1.0 (personal project)"}
 
 EVENT_TYPES = {"kontsert", "festival"}
 

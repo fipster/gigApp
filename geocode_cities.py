@@ -55,7 +55,7 @@ COORDINATES_JSON = "city_coordinates.json"
 BASE_URL = "https://nominatim.openstreetmap.org/search"
 REQUEST_DELAY = 1.1  # Nominatim's policy: stay at/under 1 req/sec
 
-USER_AGENT = "gigApp/1.0 (personal project, contact: vipp@crimson.ee)"
+USER_AGENT = "gigApp/1.0 (personal project)"
 
 
 def load_coordinates(path=COORDINATES_JSON):
