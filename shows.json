@@ -1,69 +1,5 @@
 [
   {
-    "band": "Yes",
-    "date": "2026-12-26",
-    "city": "Valga",
-    "country": "EE",
-    "venue": "YES ÖÖKLUBI",
-    "fest": null,
-    "source": "Fienta",
-    "url": "https://fienta.com/26-12-glazuur-glazur-dfm-diskoteka-30-at-nightclub-yes-valga-at-dj-den-karabljoff-den-dfm",
-    "flightTLL": {
-      "direct": false,
-      "seasonal": false,
-      "duration_minutes": null,
-      "hub_city": "Valga"
-    },
-    "flightRIX": {
-      "direct": false,
-      "seasonal": false,
-      "duration_minutes": null,
-      "hub_city": "Valga"
-    },
-    "note": "",
-    "priority": "2"
-  },
-  {
-    "band": "Mouse On Mars",
-    "date": "2026-12-29",
-    "city": "Berlin",
-    "country": "DE",
-    "venue": "20nine30",
-    "fest": null,
-    "source": "Spotify",
-    "url": "https://open.spotify.com/concert/4nr5kO67zB31G9bmbakpzB",
-    "flightTLL": {
-      "direct": true,
-      "seasonal": false,
-      "duration_minutes": 110,
-      "carriers": [
-        {
-          "name": "Ryanair",
-          "iata": "FR"
-        },
-        {
-          "name": "airBaltic",
-          "iata": "BT"
-        }
-      ],
-      "hub_city": "Berlin"
-    },
-    "flightRIX": {
-      "direct": true,
-      "seasonal": false,
-      "duration_minutes": 110,
-      "carriers": [
-        {
-          "name": "airBaltic",
-          "iata": "BT"
-        }
-      ],
-      "hub_city": "Berlin"
-    },
-    "note": "",
-    "priority": ""
-  },
-  {
     "band": "Camel",
     "date": "2026-12-31",
     "city": "Berlin",
@@ -102,6 +38,30 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Ed Rush",
+    "date": "2026-12-31",
+    "city": "Tunbridge Wells",
+    "country": "GB",
+    "venue": "Lost Tunbridge Wells",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43525269-drum-at-lost-tunbridge-wells",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Tunbridge Wells"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Tunbridge Wells"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Mr. Scruff",
@@ -265,6 +225,54 @@
     "priority": "2"
   },
   {
+    "band": "Acid Arab",
+    "date": "2027-01-07",
+    "city": "Villeurbanne",
+    "country": "FR",
+    "venue": "TRANSBORDEUR",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43265668-acid-arab-at-transbordeur",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Villeurbanne"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Villeurbanne"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Acid Arab",
+    "date": "2027-01-08",
+    "city": "Montpellier",
+    "country": "FR",
+    "venue": "Rockstore",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43265670-acid-arab-at-rockstore",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Montpellier"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Montpellier"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Iceage",
     "date": "2027-01-08",
     "city": "Aarhus",
@@ -295,6 +303,46 @@
     "priority": "2"
   },
   {
+    "band": "Mr. Scruff",
+    "date": "2027-01-08",
+    "city": "Dublin",
+    "country": "IE",
+    "venue": "The Big Romance",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43589518-mr-scruff-at-big-romance",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 195,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        }
+      ],
+      "hub_city": "Dublin"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 195,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Dublin"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Tramhaus",
     "date": "2027-01-08",
     "city": "Saint Leonards",
@@ -317,6 +365,30 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Acid Arab",
+    "date": "2027-01-09",
+    "city": "Marseille",
+    "country": "FR",
+    "venue": "Espace Julien",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43265671-acid-arab-at-espace-julien",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Marseille"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Marseille"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Iceage",
@@ -365,6 +437,46 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Mr. Scruff",
+    "date": "2027-01-09",
+    "city": "Dublin",
+    "country": "IE",
+    "venue": "Fidelity Bar",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43589515-mr-scruff-at-fidelity-bar",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 195,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        }
+      ],
+      "hub_city": "Dublin"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 195,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Dublin"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Omertà",
@@ -467,6 +579,30 @@
     "priority": "2"
   },
   {
+    "band": "Alonette",
+    "date": "2027-01-13",
+    "city": "Groningen",
+    "country": "NL",
+    "venue": "Eurosonic",
+    "fest": "FESTIVAL",
+    "source": "Songkick",
+    "url": "https://www.songkick.com/festivals/312613-eurosonic-noorderslag/id/43516114-eurosonic-noorderslag-festival-2027",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Groningen"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Groningen"
+    },
+    "note": "",
+    "priority": "est"
+  },
+  {
     "band": "John Adams",
     "date": "2027-01-13",
     "city": "London",
@@ -517,6 +653,94 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Tramhaus",
+    "date": "2027-01-13",
+    "city": "Groningen",
+    "country": "NL",
+    "venue": "Eurosonic",
+    "fest": "FESTIVAL",
+    "source": "Songkick",
+    "url": "https://www.songkick.com/festivals/312613-eurosonic-noorderslag/id/43516114-eurosonic-noorderslag-festival-2027",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Groningen"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Groningen"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
+    "band": "RIP Swirl",
+    "date": "2027-01-14",
+    "city": "Berlin",
+    "country": "DE",
+    "venue": "8mm Bar",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43591978-rip-swirl-at-8mm-bar",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 110,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Berlin"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 110,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Berlin"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Acid Arab",
+    "date": "2027-01-15",
+    "city": "Zagreb",
+    "country": "HR",
+    "venue": "Boogaloo",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43483877-acid-arab-at-boogaloo",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Zagreb"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Zagreb"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "High Brian",
@@ -669,6 +893,40 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Ash Code",
+    "date": "2027-01-16",
+    "city": "Gothenburg",
+    "country": "SE",
+    "venue": "Musikens Hus",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43538062-nnhmn-at-musikens-hus",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": 85,
+      "hub_city": "Gothenburg"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": true,
+      "duration_minutes": 85,
+      "carriers": [
+        {
+          "name": "Norwegian Air Shuttle",
+          "iata": "DY"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Gothenburg"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "High Brian",
@@ -866,6 +1124,74 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "U-Ziq",
+    "date": "2027-01-16",
+    "city": "Alicante",
+    "country": "ES",
+    "venue": "Las Cigarreras",
+    "fest": null,
+    "source": "Bandsintown",
+    "url": "https://www.bandsintown.com/e/1041323512?app_id=js_hoholabs.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": 255,
+      "hub_city": "Alicante"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 255,
+      "carriers": [
+        {
+          "name": "Norwegian Air Shuttle",
+          "iata": "DY"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Alicante"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "µ-Ziq",
+    "date": "2027-01-16",
+    "city": "Alicante",
+    "country": "ES",
+    "venue": "Cc Las Cigarreras",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43587263-uziq-at-cc-las-cigarreras",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": 255,
+      "hub_city": "Alicante"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 255,
+      "carriers": [
+        {
+          "name": "Norwegian Air Shuttle",
+          "iata": "DY"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Alicante"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Lamb of God",
@@ -1324,6 +1650,30 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Acid Arab",
+    "date": "2027-01-22",
+    "city": "Grassina Ponte A Ema",
+    "country": "IT",
+    "venue": "Casa Del Popolo Grassina",
+    "fest": null,
+    "source": "Bandsintown",
+    "url": "https://www.bandsintown.com/e/1041220368?app_id=js_hoholabs.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Grassina Ponte A Ema"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Grassina Ponte A Ema"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Four Tet",
@@ -1889,6 +2239,50 @@
         }
       ],
       "hub_city": "Brussels"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
+    "band": "Jethro Tull",
+    "date": "2027-01-24",
+    "city": "Oslo",
+    "country": "NO",
+    "venue": "Oslo Konserthus",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43593975-jethro-tull-at-oslo-konserthus",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 90,
+      "carriers": [
+        {
+          "name": "Norwegian Air Shuttle",
+          "iata": "DY"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Oslo"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 90,
+      "carriers": [
+        {
+          "name": "Norwegian Air Shuttle",
+          "iata": "DY"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Oslo"
     },
     "note": "",
     "priority": "2"
@@ -3082,6 +3476,46 @@
     "priority": ""
   },
   {
+    "band": "Acid Arab",
+    "date": "2027-01-30",
+    "city": "Paris",
+    "country": "FR",
+    "venue": "Zénith Paris La Villette",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43184452-acid-arab-at-zenith-paris-la-villette",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Transavia",
+          "iata": "HV"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Paris"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Paris"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Do Nothing",
     "date": "2027-01-30",
     "city": "Nottingham",
@@ -3579,6 +4013,42 @@
     "priority": "2"
   },
   {
+    "band": "Kaitlyn Aurelia Smith",
+    "date": "2027-01-31",
+    "city": "Milan",
+    "country": "IT",
+    "venue": "Auditorium San Fedele",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43584193-kaitlyn-aurelia-smith-at-auditorium-san-fedele",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 185,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        }
+      ],
+      "hub_city": "Milan"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 185,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Milan"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Lamb of God",
     "date": "2027-01-31",
     "city": "Budapest",
@@ -3610,6 +4080,42 @@
         }
       ],
       "hub_city": "Budapest"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Modeselektor",
+    "date": "2027-01-31",
+    "city": "Hamburg",
+    "country": "DE",
+    "venue": "Golden Pudel",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/5ag0HxVsjy6qU2SI2JUgvK",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 115,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Hamburg"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 115,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Hamburg"
     },
     "note": "",
     "priority": ""
@@ -4091,6 +4597,30 @@
     "priority": ""
   },
   {
+    "band": "Acid Arab",
+    "date": "2027-02-03",
+    "city": "Strasbourg",
+    "country": "FR",
+    "venue": "Grande Salle, La Laiterie",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43264798-acid-arab-at-grande-salle-la-laiterie",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Strasbourg"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Strasbourg"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Bonobo",
     "date": "2027-02-03",
     "city": "Newcastle Upon Tyne",
@@ -4254,6 +4784,30 @@
     "priority": "2"
   },
   {
+    "band": "Acid Arab",
+    "date": "2027-02-04",
+    "city": "Besançon",
+    "country": "FR",
+    "venue": "La Rodia",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43265674-acid-arab-at-la-rodia",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Besançon"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Besançon"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Bonobo",
     "date": "2027-02-04",
     "city": "Manchester",
@@ -4310,6 +4864,30 @@
       "seasonal": false,
       "duration_minutes": null,
       "hub_city": "Glasgow"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Earth Tongue",
+    "date": "2027-02-04",
+    "city": "Aalborg",
+    "country": "DK",
+    "venue": "Northern Winter Beat Festival",
+    "fest": "FESTIVAL",
+    "source": "Songkick",
+    "url": "https://www.songkick.com/festivals/591009-northern-winter-beat/id/43454269-northern-winter-beat-2027",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Aalborg"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Aalborg"
     },
     "note": "",
     "priority": ""
@@ -4557,6 +5135,30 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Acid Arab",
+    "date": "2027-02-05",
+    "city": "Grenoble",
+    "country": "FR",
+    "venue": "La Belle Électrique",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43265680-acid-arab-at-la-belle-electrique",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Grenoble"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Grenoble"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Bonobo",
@@ -4959,6 +5561,60 @@
     },
     "note": "",
     "priority": ""
+  },
+  {
+    "band": "Acid Arab",
+    "date": "2027-02-06",
+    "city": "Dijon",
+    "country": "FR",
+    "venue": "La Vapeur",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43265682-acid-arab-at-la-vapeur",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Dijon"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Dijon"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Antonio Tensuro",
+    "date": "2027-02-06",
+    "city": "Tallinn",
+    "country": "EE",
+    "venue": "Uus Laine",
+    "fest": null,
+    "source": "Fienta",
+    "url": "https://fienta.com/laine-live-jimi-tenor-band-fi-antonio-tensuro-surin",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": 50,
+      "hub_city": "Tallinn"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 50,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Tallinn"
+    },
+    "note": "",
+    "priority": "est"
   },
   {
     "band": "Bonobo",
@@ -6324,6 +6980,30 @@
     "priority": "2"
   },
   {
+    "band": "Acid Arab",
+    "date": "2027-02-11",
+    "city": "Mérignac",
+    "country": "FR",
+    "venue": "Krakatoa",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43265684-acid-arab-at-krakatoa",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Mérignac"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Mérignac"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Cage The Elephant",
     "date": "2027-02-11",
     "city": "Hamburg",
@@ -6441,6 +7121,54 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-02-11",
+    "city": "Stockholm",
+    "country": "SE",
+    "venue": "Fållen",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43460572-ezra-collective-at-fallen",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 65,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "Scandinavian Airlines",
+          "iata": "SK"
+        }
+      ],
+      "hub_city": "Stockholm"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 65,
+      "carriers": [
+        {
+          "name": "Norwegian Air Shuttle",
+          "iata": "DY"
+        },
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Stockholm"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Gilla Band",
@@ -6647,6 +7375,30 @@
     "priority": "2"
   },
   {
+    "band": "Acid Arab",
+    "date": "2027-02-12",
+    "city": "Biarritz",
+    "country": "FR",
+    "venue": "Atabal Biarritz",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43265688-acid-arab-at-atabal-biarritz",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Biarritz"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Biarritz"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Bonobo",
     "date": "2027-02-12",
     "city": "Glasgow",
@@ -6744,6 +7496,46 @@
     "priority": ""
   },
   {
+    "band": "De Ambassade",
+    "date": "2027-02-12",
+    "city": "Berlin",
+    "country": "DE",
+    "venue": "RSO.Berlin",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43593262-de-ambassade-at-rsoberlin",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 110,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Berlin"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 110,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Berlin"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
     "band": "Do Nothing",
     "date": "2027-02-12",
     "city": "Southampton",
@@ -6766,6 +7558,30 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Earth Tongue",
+    "date": "2027-02-12",
+    "city": "The Hague",
+    "country": "NL",
+    "venue": "Paard",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/1SbLUFML8TIhaiJiQuRvaF",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "The Hague"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "The Hague"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Gilla Band",
@@ -7046,6 +7862,30 @@
     "priority": "2"
   },
   {
+    "band": "Acid Arab",
+    "date": "2027-02-13",
+    "city": "Ramonville St Agne",
+    "country": "FR",
+    "venue": "Le Bikini",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43265694-acid-arab-at-le-bikini",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Ramonville St Agne"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Ramonville St Agne"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Bonobo",
     "date": "2027-02-13",
     "city": "Glasgow",
@@ -7094,6 +7934,30 @@
     "priority": ""
   },
   {
+    "band": "De Ambassade",
+    "date": "2027-02-13",
+    "city": "Leipzig",
+    "country": "DE",
+    "venue": "UT Connewitz",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43593263-de-ambassade-at-ut-connewitz",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Leipzig"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Leipzig"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
     "band": "Do Nothing",
     "date": "2027-02-13",
     "city": "Birmingham",
@@ -7123,6 +7987,70 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Earth Tongue",
+    "date": "2027-02-13",
+    "city": "Tilburg",
+    "country": "NL",
+    "venue": "Poppodium 013",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/7Avrmwtx9KApf4fJOFhkxa",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Tilburg"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Tilburg"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-02-13",
+    "city": "Berlin",
+    "country": "DE",
+    "venue": "Columbiahalle",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43305441-ezra-collective-at-columbiahalle",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 110,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Berlin"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 110,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Berlin"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Gilla Band",
@@ -7638,6 +8566,37 @@
     "priority": ""
   },
   {
+    "band": "Earth Tongue",
+    "date": "2027-02-15",
+    "city": "Cologne",
+    "country": "DE",
+    "venue": "Kantine",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/5pswSECBC6aFiFqxpnfvdr",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": 135,
+      "hub_city": "Cologne"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": true,
+      "duration_minutes": 135,
+      "seasonal_months": "May–Aug",
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        }
+      ],
+      "hub_city": "Cologne"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Pendulum",
     "date": "2027-02-15",
     "city": "Budapest",
@@ -7896,6 +8855,78 @@
         }
       ],
       "hub_city": "Barcelona"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Earth Tongue",
+    "date": "2027-02-16",
+    "city": "Hamburg",
+    "country": "DE",
+    "venue": "Markthalle",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/1QAw1cwcJJ13GQLAxgQrXw",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 115,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Hamburg"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 115,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Hamburg"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-02-16",
+    "city": "Brussels",
+    "country": "BE",
+    "venue": "Ancienne Belgique (AB)",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43305442-ezra-collective-at-ancienne-belgique",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 160,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Brussels"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 160,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Brussels"
     },
     "note": "",
     "priority": ""
@@ -8324,6 +9355,42 @@
     "priority": ""
   },
   {
+    "band": "Ezra Collective",
+    "date": "2027-02-17",
+    "city": "Brussels",
+    "country": "BE",
+    "venue": "Ancienne Belgique",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/3jRZudTqqpBwgWUAxjpDdq",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 160,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Brussels"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 160,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Brussels"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Lamb of God",
     "date": "2027-02-17",
     "city": "Copenhagen",
@@ -8548,6 +9615,30 @@
     "priority": ""
   },
   {
+    "band": "Acid Arab",
+    "date": "2027-02-18",
+    "city": "La Roche-sur-Yon",
+    "country": "FR",
+    "venue": "Quai M",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43265698-acid-arab-at-quai-m",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "La Roche-sur-Yon"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "La Roche-sur-Yon"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "BODEGA",
     "date": "2027-02-18",
     "city": "Edinburgh",
@@ -8628,6 +9719,40 @@
       "seasonal": false,
       "duration_minutes": null,
       "hub_city": "Lausanne"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Earth Tongue",
+    "date": "2027-02-18",
+    "city": "Gothenburg",
+    "country": "SE",
+    "venue": "Pustervik",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/1LRLfkvdLnAzeBmTZzfcQk",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": 85,
+      "hub_city": "Gothenburg"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": true,
+      "duration_minutes": 85,
+      "carriers": [
+        {
+          "name": "Norwegian Air Shuttle",
+          "iata": "DY"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Gothenburg"
     },
     "note": "",
     "priority": ""
@@ -8765,6 +9890,30 @@
     "priority": ""
   },
   {
+    "band": "Acid Arab",
+    "date": "2027-02-19",
+    "city": "La Rochelle",
+    "country": "FR",
+    "venue": "La Sirène",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43265701-acid-arab-at-la-sirene",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "La Rochelle"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "La Rochelle"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "BODEGA",
     "date": "2027-02-19",
     "city": "Birmingham",
@@ -8851,6 +10000,105 @@
         }
       ],
       "hub_city": "Zurich"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "De Ambassade",
+    "date": "2027-02-19",
+    "city": "Antwerp",
+    "country": "BE",
+    "venue": "Het Bos",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43593264-de-ambassade-at-het-bos",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Antwerp"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Antwerp"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
+    "band": "Earth Tongue",
+    "date": "2027-02-19",
+    "city": "Oslo",
+    "country": "NO",
+    "venue": "Leiligheten Rockefeller",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/05ovOO9qCADfSDTqULSBGD",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 90,
+      "carriers": [
+        {
+          "name": "Norwegian Air Shuttle",
+          "iata": "DY"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Oslo"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 90,
+      "carriers": [
+        {
+          "name": "Norwegian Air Shuttle",
+          "iata": "DY"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Oslo"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-02-19",
+    "city": "Cologne",
+    "country": "DE",
+    "venue": "Carlswerk Victoria",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43305443-ezra-collective-at-carlswerk-victoria",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": 135,
+      "hub_city": "Cologne"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": true,
+      "duration_minutes": 135,
+      "seasonal_months": "May–Aug",
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        }
+      ],
+      "hub_city": "Cologne"
     },
     "note": "",
     "priority": ""
@@ -9129,6 +10377,30 @@
     "priority": ""
   },
   {
+    "band": "Acid Arab",
+    "date": "2027-02-20",
+    "city": "Nantes",
+    "country": "FR",
+    "venue": "Stereolux",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43265704-acid-arab-at-stereolux",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Nantes"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Nantes"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Cage The Elephant",
     "date": "2027-02-20",
     "city": "Paris",
@@ -9195,6 +10467,90 @@
         }
       ],
       "hub_city": "Turin"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Down",
+    "date": "2027-02-20",
+    "city": "Newry",
+    "country": "GB",
+    "venue": "Pairc Esler",
+    "fest": null,
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.ie/down-v-tyrone-allianz-football-league-newry-20-02-2027/event/38006591F853298F",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Newry"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Newry"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
+    "band": "Earth Tongue",
+    "date": "2027-02-20",
+    "city": "Johanneshov",
+    "country": "SE",
+    "venue": "Fållan",
+    "fest": null,
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.se/event/uncle-acid-and-the-deadbeats-tickets/742240026?language=en-us",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Johanneshov"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Johanneshov"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-02-20",
+    "city": "Amsterdam",
+    "country": "NL",
+    "venue": "Arena Boulevard 590",
+    "fest": null,
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.nl/event/ezra-collective-here-because-of-hope-tickets/83481807?language=en-us",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 150,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Amsterdam"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 150,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Amsterdam"
     },
     "note": "",
     "priority": ""
@@ -9771,6 +11127,46 @@
     "priority": ""
   },
   {
+    "band": "Earth Tongue",
+    "date": "2027-02-22",
+    "city": "Helsinki",
+    "country": "FI",
+    "venue": "Ääniwalli",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/5OPiRHELR1s9DIcYhgYUUF",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 30,
+      "carriers": [
+        {
+          "name": "Finnair",
+          "iata": "AY"
+        }
+      ],
+      "hub_city": "Helsinki"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 30,
+      "carriers": [
+        {
+          "name": "Finnair",
+          "iata": "AY"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Helsinki"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Iceage",
     "date": "2027-02-22",
     "city": "Manchester",
@@ -9991,6 +11387,30 @@
       "seasonal": false,
       "duration_minutes": null,
       "hub_city": "Leipzig"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-02-23",
+    "city": "Villeurbanne",
+    "country": "FR",
+    "venue": "TRANSBORDEUR",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43306281-ezra-collective-at-transbordeur",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Villeurbanne"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Villeurbanne"
     },
     "note": "",
     "priority": ""
@@ -10309,6 +11729,94 @@
     "priority": ""
   },
   {
+    "band": "Earth Tongue",
+    "date": "2027-02-24",
+    "city": "Copenhagen",
+    "country": "DK",
+    "venue": "Øresundsvej 6",
+    "fest": null,
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.dk/event/uncle-acid-and-the-deadbeats-tickets/36688745?language=en-us",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 100,
+      "carriers": [
+        {
+          "name": "Scandinavian Airlines",
+          "iata": "SK"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Copenhagen"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 100,
+      "carriers": [
+        {
+          "name": "Norwegian Air Shuttle",
+          "iata": "DY"
+        },
+        {
+          "name": "Scandinavian Airlines",
+          "iata": "SK"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Copenhagen"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-02-24",
+    "city": "Paris",
+    "country": "FR",
+    "venue": "Zénith Paris La Villette",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43305445-ezra-collective-at-zenith-paris-la-villette",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Transavia",
+          "iata": "HV"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Paris"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Paris"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Iceage",
     "date": "2027-02-24",
     "city": "London",
@@ -10577,6 +12085,46 @@
       "seasonal": false,
       "duration_minutes": null,
       "hub_city": "Glasgow"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Earth Tongue",
+    "date": "2027-02-25",
+    "city": "Berlin",
+    "country": "DE",
+    "venue": "Festsaal Kreuzberg",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/0mgEintHvcVGLSSgffhHaC",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 110,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Berlin"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 110,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Berlin"
     },
     "note": "",
     "priority": ""
@@ -10916,6 +12464,70 @@
     "priority": ""
   },
   {
+    "band": "Earth Tongue",
+    "date": "2027-02-26",
+    "city": "Vienna",
+    "country": "AT",
+    "venue": "Flex Cafe",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/1VAwFz9nRlP2Hxr7sX2Ky1",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 150,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Vienna"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 150,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Vienna"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-02-26",
+    "city": "Bristol",
+    "country": "GB",
+    "venue": "The Prospect Building",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43305446-ezra-collective-at-prospect-building",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Bristol"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Bristol"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Gray",
     "date": "2027-02-26",
     "city": "Guildford",
@@ -11162,6 +12774,30 @@
     "priority": ""
   },
   {
+    "band": "Acid Arab",
+    "date": "2027-02-27",
+    "city": "Lausanne",
+    "country": "CH",
+    "venue": "Les Docks",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43265705-acid-arab-at-les-docks",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Lausanne"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Lausanne"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "BODEGA",
     "date": "2027-02-27",
     "city": "Rotterdam",
@@ -11233,6 +12869,66 @@
         }
       ],
       "hub_city": "London"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Earth Tongue",
+    "date": "2027-02-27",
+    "city": "Munich",
+    "country": "DE",
+    "venue": "Technikum",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/0PqPkI6MVHh8vxPK6c7kam",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 150,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Munich"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 150,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Munich"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-02-27",
+    "city": "Bristol",
+    "country": "GB",
+    "venue": "The Prospect Building",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43305447-ezra-collective-at-prospect-building",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Bristol"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Bristol"
     },
     "note": "",
     "priority": ""
@@ -11638,6 +13334,54 @@
     "priority": ""
   },
   {
+    "band": "Down",
+    "date": "2027-02-28",
+    "city": "Loch Garman",
+    "country": "IE",
+    "venue": "Chadwicks Wexford Park",
+    "fest": null,
+    "source": "Bandsintown",
+    "url": "https://www.bandsintown.com/e/1041311897?app_id=js_hoholabs.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Loch Garman"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Loch Garman"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-02-28",
+    "city": "Bristol",
+    "country": "GB",
+    "venue": "The Prospect Building",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43317027-ezra-collective-at-prospect-building",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Bristol"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Bristol"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Jethro Tull",
     "date": "2027-02-28",
     "city": "Uppsala",
@@ -11846,6 +13590,42 @@
     "priority": ""
   },
   {
+    "band": "Earth Tongue",
+    "date": "2027-03-01",
+    "city": "Zurich",
+    "country": "CH",
+    "venue": "Plaza",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/0L2aWeYMUyvH7I466x1pRa",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 170,
+      "carriers": [
+        {
+          "name": "Swiss International Air Lines",
+          "iata": "LX"
+        }
+      ],
+      "hub_city": "Zurich"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 170,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Zurich"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Lebanon Hanover",
     "date": "2027-03-01",
     "city": "Budapest",
@@ -11916,6 +13696,42 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Earth Tongue",
+    "date": "2027-03-02",
+    "city": "Milan",
+    "country": "IT",
+    "venue": "Magazzini Generali",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/2wS9UNbwD4WlqjUee3HiOj",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 185,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        }
+      ],
+      "hub_city": "Milan"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 185,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Milan"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Rush",
@@ -12033,6 +13849,61 @@
         }
       ],
       "hub_city": "Brussels"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Earth Tongue",
+    "date": "2027-03-03",
+    "city": "Villeurbanne",
+    "country": "FR",
+    "venue": "Transbordeur",
+    "fest": null,
+    "source": "Bandsintown",
+    "url": "https://www.bandsintown.com/e/109296505?app_id=js_hoholabs.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Villeurbanne"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Villeurbanne"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-03-03",
+    "city": "Nottingham",
+    "country": "GB",
+    "venue": "Nottingham Rock City",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43305448-ezra-collective-at-nottingham-rock-city",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": 170,
+      "hub_city": "Nottingham"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": true,
+      "duration_minutes": 170,
+      "seasonal_months": "Dec–Aug",
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        }
+      ],
+      "hub_city": "Nottingham"
     },
     "note": "",
     "priority": ""
@@ -12320,6 +14191,50 @@
     "priority": ""
   },
   {
+    "band": "Acid Arab",
+    "date": "2027-03-05",
+    "city": "Warsaw",
+    "country": "PL",
+    "venue": "Klub Palladium",
+    "fest": null,
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.pl/event/acid-arab-tickets/1866494007?language=en-us",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 100,
+      "carriers": [
+        {
+          "name": "LOT Polish Airlines",
+          "iata": "LO"
+        },
+        {
+          "name": "Wizz Air",
+          "iata": "W6"
+        }
+      ],
+      "hub_city": "Warsaw"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 100,
+      "carriers": [
+        {
+          "name": "LOT Polish Airlines",
+          "iata": "LO"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Warsaw"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "BODEGA",
     "date": "2027-03-05",
     "city": "Tourcoing",
@@ -12375,6 +14290,86 @@
         }
       ],
       "hub_city": "Amsterdam"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Earth Tongue",
+    "date": "2027-03-05",
+    "city": "Paris",
+    "country": "FR",
+    "venue": "La Machine du Moulin Rouge",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/2rowDfvs1nprygTJZYgnvo",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Transavia",
+          "iata": "HV"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Paris"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Paris"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-03-05",
+    "city": "Dublin",
+    "country": "IE",
+    "venue": "3Olympia Theatre",
+    "fest": null,
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.ie/ezra-collective-dublin-05-03-2027/event/180064D998C8A943",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 195,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        }
+      ],
+      "hub_city": "Dublin"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 195,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Dublin"
     },
     "note": "",
     "priority": ""
@@ -12582,6 +14577,98 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Earth Tongue",
+    "date": "2027-03-06",
+    "city": "London",
+    "country": "GB",
+    "venue": "O2 Shepherds Bush Empire",
+    "fest": null,
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.co.uk/uncle-acid-and-the-deadbeats-london-06-03-2027/event/3E00651A1297646E",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Jet2.com",
+          "iata": "LS"
+        },
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "Wizz Air",
+          "iata": "W6"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "London"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "London"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-03-06",
+    "city": "Dublin",
+    "country": "IE",
+    "venue": "3Olympia Theatre",
+    "fest": null,
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.ie/ezra-collective-dublin-06-03-2027/event/180064D998CAA95A",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 195,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        }
+      ],
+      "hub_city": "Dublin"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 195,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Dublin"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Gray",
@@ -13048,6 +15135,30 @@
     "priority": "2"
   },
   {
+    "band": "Ezra Collective",
+    "date": "2027-03-08",
+    "city": "Glasgow",
+    "country": "GB",
+    "venue": "O2 Academy Glasgow",
+    "fest": null,
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.co.uk/ezra-collective-glasgow-08-03-2027/event/3E0064D9C1217AA6",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Glasgow"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Glasgow"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Kool & The Gang",
     "date": "2027-03-08",
     "city": "Amsterdam",
@@ -13299,6 +15410,46 @@
     "priority": ""
   },
   {
+    "band": "Acid Arab",
+    "date": "2027-03-10",
+    "city": "Paris",
+    "country": "FR",
+    "venue": "Grande Salle Pierre Boulez",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/2M8jPzh1ubqFkJGPG97CaI",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Transavia",
+          "iata": "HV"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Paris"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Paris"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "BODEGA",
     "date": "2027-03-10",
     "city": "Bordeaux",
@@ -13406,6 +15557,43 @@
         }
       ],
       "hub_city": "Warsaw"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-03-10",
+    "city": "Edinburgh",
+    "country": "GB",
+    "venue": "Usher Hall",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43305451-ezra-collective-at-usher-hall",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": true,
+      "duration_minutes": 175,
+      "seasonal_months": "Mar–Apr",
+      "carriers": [
+        {
+          "name": "Jet2.com",
+          "iata": "LS"
+        }
+      ],
+      "hub_city": "Edinburgh"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 175,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        }
+      ],
+      "hub_city": "Edinburgh"
     },
     "note": "",
     "priority": ""
@@ -13684,6 +15872,30 @@
     "priority": "2"
   },
   {
+    "band": "Slift",
+    "date": "2027-03-11",
+    "city": "Le Mans",
+    "country": "FR",
+    "venue": "Complexe Jean Carmet",
+    "fest": "FESTIVAL",
+    "source": "Songkick",
+    "url": "https://www.songkick.com/festivals/3806683-tramhaus-1ere-partie-inderama-6/id/43430897-tramhaus--1re-partie--indrama-6-2027",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Le Mans"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Le Mans"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
     "band": "The Orb",
     "date": "2027-03-11",
     "city": "Dublin",
@@ -13800,6 +16012,30 @@
     "priority": "2"
   },
   {
+    "band": "Acid Arab",
+    "date": "2027-03-12",
+    "city": "Roubaix",
+    "country": "FR",
+    "venue": "La Condition Publique",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43265706-acid-arab-at-la-condition-publique",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Roubaix"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Roubaix"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "BODEGA",
     "date": "2027-03-12",
     "city": "Milan",
@@ -13855,6 +16091,43 @@
       "seasonal": false,
       "duration_minutes": null,
       "hub_city": "Wroclaw"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-03-12",
+    "city": "Manchester",
+    "country": "GB",
+    "venue": "Warehouse, Aviva Studios",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43305452-ezra-collective-at-warehouse-aviva-studios",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": true,
+      "duration_minutes": 195,
+      "seasonal_months": "Feb–Apr",
+      "carriers": [
+        {
+          "name": "Jet2.com",
+          "iata": "LS"
+        }
+      ],
+      "hub_city": "Manchester"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 195,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        }
+      ],
+      "hub_city": "Manchester"
     },
     "note": "",
     "priority": ""
@@ -13939,6 +16212,30 @@
       "seasonal": false,
       "duration_minutes": null,
       "hub_city": "Granada"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Plaid",
+    "date": "2027-03-12",
+    "city": "Norwich",
+    "country": "GB",
+    "venue": "Norwich Arts Centre",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43587755-plaid-at-norwich-arts-centre",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Norwich"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Norwich"
     },
     "note": "",
     "priority": ""
@@ -14073,30 +16370,6 @@
     "priority": ""
   },
   {
-    "band": "Slift",
-    "date": "2027-03-12",
-    "city": "Le Mans",
-    "country": "FR",
-    "venue": "Le Scarron",
-    "fest": null,
-    "source": "Spotify",
-    "url": "https://open.spotify.com/concert/5vgXiqmyjNtNquxBIlUyWn",
-    "flightTLL": {
-      "direct": false,
-      "seasonal": false,
-      "duration_minutes": null,
-      "hub_city": "Le Mans"
-    },
-    "flightRIX": {
-      "direct": false,
-      "seasonal": false,
-      "duration_minutes": null,
-      "hub_city": "Le Mans"
-    },
-    "note": "",
-    "priority": "2"
-  },
-  {
     "band": "СОЮЗ",
     "date": "2027-03-12",
     "city": "Mainz",
@@ -14116,6 +16389,30 @@
       "seasonal": false,
       "duration_minutes": null,
       "hub_city": "Mainz"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Acid Arab",
+    "date": "2027-03-13",
+    "city": "Reims",
+    "country": "FR",
+    "venue": "La Cartonnerie",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43265707-acid-arab-at-la-cartonnerie",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Reims"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Reims"
     },
     "note": "",
     "priority": ""
@@ -14188,6 +16485,43 @@
       "seasonal": false,
       "duration_minutes": null,
       "hub_city": "Gdansk"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-03-13",
+    "city": "Manchester",
+    "country": "GB",
+    "venue": "Aviva Studios",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43318784-ezra-collective-at-aviva-studios",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": true,
+      "duration_minutes": 195,
+      "seasonal_months": "Feb–Apr",
+      "carriers": [
+        {
+          "name": "Jet2.com",
+          "iata": "LS"
+        }
+      ],
+      "hub_city": "Manchester"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 195,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        }
+      ],
+      "hub_city": "Manchester"
     },
     "note": "",
     "priority": ""
@@ -14358,6 +16692,37 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-03-14",
+    "city": "Birmingham",
+    "country": "GB",
+    "venue": "O2 Academy Birmingham",
+    "fest": null,
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.co.uk/ezra-collective-birmingham-14-03-2027/event/3E0064D7922228F2",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": true,
+      "duration_minutes": 190,
+      "seasonal_months": "Mar–Apr",
+      "carriers": [
+        {
+          "name": "Jet2.com",
+          "iata": "LS"
+        }
+      ],
+      "hub_city": "Birmingham"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": 190,
+      "hub_city": "Birmingham"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Igorrr",
@@ -14944,6 +17309,50 @@
     "priority": ""
   },
   {
+    "band": "Acid Arab",
+    "date": "2027-03-18",
+    "city": "Oslo",
+    "country": "NO",
+    "venue": "Rockefeller",
+    "fest": "FESTIVAL",
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.no/event/acid-arab-tickets/1565075878?language=en-us",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 90,
+      "carriers": [
+        {
+          "name": "Norwegian Air Shuttle",
+          "iata": "DY"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Oslo"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 90,
+      "carriers": [
+        {
+          "name": "Norwegian Air Shuttle",
+          "iata": "DY"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Oslo"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Bonobo",
     "date": "2027-03-18",
     "city": "Vienna",
@@ -14979,6 +17388,58 @@
         }
       ],
       "hub_city": "Vienna"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-03-18",
+    "city": "London",
+    "country": "GB",
+    "venue": "O2 Academy Brixton",
+    "fest": null,
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.co.uk/ezra-collective-london-18-03-2027/event/3E0064DED29D8723",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Jet2.com",
+          "iata": "LS"
+        },
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "Wizz Air",
+          "iata": "W6"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "London"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "London"
     },
     "note": "",
     "priority": ""
@@ -15339,6 +17800,58 @@
       "seasonal": false,
       "duration_minutes": null,
       "hub_city": "Ingoldmells"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-03-19",
+    "city": "London",
+    "country": "GB",
+    "venue": "O2 Academy Brixton",
+    "fest": null,
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.co.uk/ezra-collective-london-19-03-2027/event/3E0064DED7948BF2",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Jet2.com",
+          "iata": "LS"
+        },
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "Wizz Air",
+          "iata": "W6"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "London"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "London"
     },
     "note": "",
     "priority": ""
@@ -15719,6 +18232,54 @@
     "priority": ""
   },
   {
+    "band": "Acid Arab",
+    "date": "2027-03-20",
+    "city": "Copenhagen",
+    "country": "DK",
+    "venue": "Amager Bio",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43493311-acid-arab-at-amager-bio",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 100,
+      "carriers": [
+        {
+          "name": "Scandinavian Airlines",
+          "iata": "SK"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Copenhagen"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 100,
+      "carriers": [
+        {
+          "name": "Norwegian Air Shuttle",
+          "iata": "DY"
+        },
+        {
+          "name": "Scandinavian Airlines",
+          "iata": "SK"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Copenhagen"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Buzzcocks",
     "date": "2027-03-20",
     "city": "Norwich",
@@ -15738,6 +18299,58 @@
       "seasonal": false,
       "duration_minutes": null,
       "hub_city": "Norwich"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-03-20",
+    "city": "London",
+    "country": "GB",
+    "venue": "O2 Academy Brixton",
+    "fest": null,
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.co.uk/ezra-collective-london-20-03-2027/event/3E0064DEF03EAD27",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Jet2.com",
+          "iata": "LS"
+        },
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "Wizz Air",
+          "iata": "W6"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "London"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "London"
     },
     "note": "",
     "priority": ""
@@ -15883,6 +18496,42 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Mr. Scruff",
+    "date": "2027-03-20",
+    "city": "Hamburg",
+    "country": "DE",
+    "venue": "Knust",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43590970-mr-scruff-at-knust",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 115,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Hamburg"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 115,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Hamburg"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Odyssey",
@@ -16043,6 +18692,58 @@
         }
       ],
       "hub_city": "Munich"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-03-21",
+    "city": "London",
+    "country": "GB",
+    "venue": "O2 Academy Brixton",
+    "fest": null,
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.co.uk/ezra-collective-london-21-03-2027/event/3E0064DEF08DADB0",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Jet2.com",
+          "iata": "LS"
+        },
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "Wizz Air",
+          "iata": "W6"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "London"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "London"
     },
     "note": "",
     "priority": ""
@@ -16477,6 +19178,42 @@
     "priority": "2"
   },
   {
+    "band": "Acid Arab",
+    "date": "2027-03-24",
+    "city": "Brussels",
+    "country": "BE",
+    "venue": "Ancienne Belgique (AB)",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43265709-acid-arab-at-ancienne-belgique",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 160,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Brussels"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 160,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Brussels"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Bonobo",
     "date": "2027-03-24",
     "city": "Milan",
@@ -16675,6 +19412,30 @@
     "priority": ""
   },
   {
+    "band": "Acid Arab",
+    "date": "2027-03-25",
+    "city": "Metz",
+    "country": "FR",
+    "venue": "La BAM (La Boite à Musiques)",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43265710-acid-arab-at-la-bam",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Metz"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Metz"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Decapitated",
     "date": "2027-03-25",
     "city": "Oslo",
@@ -16741,6 +19502,46 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Sofie Birch",
+    "date": "2027-03-25",
+    "city": "Berlin",
+    "country": "DE",
+    "venue": "LARK",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/0ubR6mLbN7K1wOLCyO9y5N",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 110,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Berlin"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 110,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Berlin"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "The Funky Lowlives",
@@ -16829,6 +19630,30 @@
     },
     "note": "",
     "priority": ""
+  },
+  {
+    "band": "Lyyti",
+    "date": "2027-03-26",
+    "city": "Joensuu",
+    "country": "FI",
+    "venue": "Kerubin Sali",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43582869-lyyti-at-kerubin-sali",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Joensuu"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Joensuu"
+    },
+    "note": "",
+    "priority": "2"
   },
   {
     "band": "Maruja",
@@ -17226,6 +20051,30 @@
         }
       ],
       "hub_city": "Krakow"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Somali Yacht Club",
+    "date": "2027-03-27",
+    "city": "Kyiv",
+    "country": "UA",
+    "venue": "Atlas",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/7FLp9YUTPflvLnp85ltNks",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Kyiv"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Kyiv"
     },
     "note": "",
     "priority": ""
@@ -17736,6 +20585,30 @@
     "priority": "2"
   },
   {
+    "band": "Sofie Birch",
+    "date": "2027-03-31",
+    "city": "Stoke Newington",
+    "country": "GB",
+    "venue": "St Matthias Church",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43478648-sofie-birch-at-st-matthias-church",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Stoke Newington"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Stoke Newington"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "The Funky Lowlives",
     "date": "2027-03-31",
     "city": "Norwich",
@@ -18002,6 +20875,30 @@
     "priority": ""
   },
   {
+    "band": "Sofie Birch",
+    "date": "2027-04-01",
+    "city": "Antwerp",
+    "country": "BE",
+    "venue": "TRIX",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43478268-sofie-birch-at-trix",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Antwerp"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Antwerp"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "The Funky Lowlives",
     "date": "2027-04-01",
     "city": "Nottingham",
@@ -18075,6 +20972,46 @@
     },
     "note": "",
     "priority": "est"
+  },
+  {
+    "band": "Acid Arab",
+    "date": "2027-04-02",
+    "city": "Berlin",
+    "country": "DE",
+    "venue": "Huxley's",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43484003-acid-arab-at-huxleys",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 110,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Berlin"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 110,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Berlin"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Blue Oyster Cult",
@@ -18274,6 +21211,46 @@
     "priority": ""
   },
   {
+    "band": "Sofie Birch",
+    "date": "2027-04-02",
+    "city": "Paris",
+    "country": "FR",
+    "venue": "La Marbrerie",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43479347-sofie-birch-at-la-marbrerie",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Transavia",
+          "iata": "HV"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Paris"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Paris"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Still House Plants",
     "date": "2027-04-02",
     "city": "Bristol",
@@ -18320,6 +21297,30 @@
     },
     "note": "",
     "priority": ""
+  },
+  {
+    "band": "Belako",
+    "date": "2027-04-03",
+    "city": "Saint Agathon",
+    "country": "FR",
+    "venue": "La Grande Ourse",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43588560-belako-at-la-grande-ourse",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Saint Agathon"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Saint Agathon"
+    },
+    "note": "",
+    "priority": "2"
   },
   {
     "band": "Blue Oyster Cult",
@@ -18560,6 +21561,50 @@
       "seasonal": false,
       "duration_minutes": null,
       "hub_city": "Wrexham"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Sofie Birch",
+    "date": "2027-04-03",
+    "city": "Barcelona",
+    "country": "ES",
+    "venue": "Casa Montjuïc",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43479085-sofie-birch-at-casa-montjuic",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 240,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Barcelona"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 240,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Barcelona"
     },
     "note": "",
     "priority": ""
@@ -19638,6 +22683,40 @@
     "priority": ""
   },
   {
+    "band": "Sofie Birch",
+    "date": "2027-04-08",
+    "city": "Gothenburg",
+    "country": "SE",
+    "venue": "Nefertiti Jazz Club",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43569856-sofie-birch-at-nefertiti-jazz-club",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": 85,
+      "hub_city": "Gothenburg"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": true,
+      "duration_minutes": 85,
+      "carriers": [
+        {
+          "name": "Norwegian Air Shuttle",
+          "iata": "DY"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Gothenburg"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "The Cinematic Orchestra",
     "date": "2027-04-08",
     "city": "Berlin",
@@ -20147,6 +23226,54 @@
     "priority": ""
   },
   {
+    "band": "Сироткин",
+    "date": "2027-04-09",
+    "city": "Sankt-peterburg",
+    "country": "RU",
+    "venue": "A2 Green Concert",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/5UwOO4Bh1KDpAv1PKxsmFC",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Sankt-peterburg"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Sankt-peterburg"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Acid Arab",
+    "date": "2027-04-10",
+    "city": "Rennes",
+    "country": "FR",
+    "venue": "Cabaret Botanique",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43528737-acid-arab-at-cabaret-botanique",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Rennes"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Rennes"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Colin Stetson",
     "date": "2027-04-10",
     "city": "The Hague",
@@ -20242,6 +23369,43 @@
         }
       ],
       "hub_city": "London"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "LTJ Bukem",
+    "date": "2027-04-10",
+    "city": "Edinburgh",
+    "country": "GB",
+    "venue": "Liquid Room",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/4WEMoItRb6XYkKAvoLtBso",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": true,
+      "duration_minutes": 175,
+      "seasonal_months": "Mar–Apr",
+      "carriers": [
+        {
+          "name": "Jet2.com",
+          "iata": "LS"
+        }
+      ],
+      "hub_city": "Edinburgh"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 175,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        }
+      ],
+      "hub_city": "Edinburgh"
     },
     "note": "",
     "priority": ""
@@ -21855,6 +25019,47 @@
     "priority": "2"
   },
   {
+    "band": "Vana",
+    "date": "2027-04-14",
+    "city": "Prague",
+    "country": "CZ",
+    "venue": "Palác Akropolis",
+    "fest": "FESTIVAL",
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.cz/event/northlane-vana-cenobia-reliqa-tickets/542026262?language=en-us",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": true,
+      "duration_minutes": 130,
+      "seasonal_months": "May–Aug",
+      "carriers": [
+        {
+          "name": "Eurowings",
+          "iata": "EW"
+        }
+      ],
+      "hub_city": "Prague"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 130,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Prague"
+    },
+    "note": "",
+    "priority": "est"
+  },
+  {
     "band": "Widowspeak",
     "date": "2027-04-14",
     "city": "Rome",
@@ -22664,6 +25869,58 @@
     "priority": ""
   },
   {
+    "band": "Acid Arab",
+    "date": "2027-04-17",
+    "city": "London",
+    "country": "GB",
+    "venue": "Village Underground",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43429963-acid-arab-at-village-underground",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Jet2.com",
+          "iata": "LS"
+        },
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "Wizz Air",
+          "iata": "W6"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "London"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "London"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Brian Jonestown Massacre",
     "date": "2027-04-17",
     "city": "Liverpool",
@@ -23089,6 +26346,30 @@
     "priority": "est"
   },
   {
+    "band": "Do Nothing",
+    "date": "2027-04-18",
+    "city": "Praha 10",
+    "country": "CZ",
+    "venue": "Café V lese",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/56pa1Q5buI0PgUprTjzW9C",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Praha 10"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Praha 10"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
     "band": "Mastodon",
     "date": "2027-04-18",
     "city": "Johanneshov",
@@ -23318,6 +26599,42 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Plaid",
+    "date": "2027-04-19",
+    "city": "Milan",
+    "country": "IT",
+    "venue": "Auditorium San Fedele",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43584292-plaid-at-auditorium-san-fedele",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 185,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        }
+      ],
+      "hub_city": "Milan"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 185,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Milan"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Do Nothing",
@@ -24367,6 +27684,30 @@
     "priority": ""
   },
   {
+    "band": "The Orb",
+    "date": "2027-04-23",
+    "city": "Guildford",
+    "country": "GB",
+    "venue": "Boileroom",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/7qdvPbKnANhE6DwEf7Mo7M",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Guildford"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Guildford"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
     "band": "Vana",
     "date": "2027-04-23",
     "city": "Birmingham",
@@ -24396,6 +27737,82 @@
     },
     "note": "",
     "priority": "est"
+  },
+  {
+    "band": "Zero 7",
+    "date": "2027-04-23",
+    "city": "London",
+    "country": "GB",
+    "venue": "Fox and Firkin",
+    "fest": null,
+    "source": "Ticketmaster",
+    "url": "https://www.universe.com/events/zero-7-dj-set-tickets-5YD81L?ref=ticketmaster",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Jet2.com",
+          "iata": "LS"
+        },
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "Wizz Air",
+          "iata": "W6"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "London"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "London"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
+    "band": "Сироткин",
+    "date": "2027-04-23",
+    "city": "Moscow",
+    "country": "RU",
+    "venue": "VK Stadium",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/1xPiVJzh0C7UlHBfEnkGSu",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Moscow"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Moscow"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Brian Jonestown Massacre",
@@ -24457,6 +27874,40 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Earth, Wind & Fire",
+    "date": "2027-04-24",
+    "city": "Gothenburg",
+    "country": "SE",
+    "venue": "Big Stage (Jacy'z)",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/3PRqtH69YPJH6Minz7gDgS",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": 85,
+      "hub_city": "Gothenburg"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": true,
+      "duration_minutes": 85,
+      "carriers": [
+        {
+          "name": "Norwegian Air Shuttle",
+          "iata": "DY"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Gothenburg"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Fuzz",
@@ -24987,6 +28438,30 @@
     "priority": "2"
   },
   {
+    "band": "Tortoise",
+    "date": "2027-04-25",
+    "city": "Krems An Der Donau",
+    "country": "AT",
+    "venue": "Krems an der Donau",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/3tJuJJ07TBc4DOCOPHqgIM",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Krems An Der Donau"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Krems An Der Donau"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
     "band": "Tramhaus",
     "date": "2027-04-25",
     "city": "Hamburg",
@@ -25309,6 +28784,30 @@
       "seasonal": false,
       "duration_minutes": null,
       "hub_city": "Brighton"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
+    "band": "Do Nothing",
+    "date": "2027-04-29",
+    "city": "Groningen",
+    "country": "NL",
+    "venue": "Vera",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/4geZLlmh8g2E82AMXwKwiq",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Groningen"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Groningen"
     },
     "note": "",
     "priority": "2"
@@ -28503,6 +32002,54 @@
     "priority": "2"
   },
   {
+    "band": "Maruja",
+    "date": "2027-05-15",
+    "city": "Copenhagen",
+    "country": "DK",
+    "venue": "VEGA - Musikkens Hus, Store VEGA",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/64LQovUXBYP9nLhbAMyrlm",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 100,
+      "carriers": [
+        {
+          "name": "Scandinavian Airlines",
+          "iata": "SK"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Copenhagen"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 100,
+      "carriers": [
+        {
+          "name": "Norwegian Air Shuttle",
+          "iata": "DY"
+        },
+        {
+          "name": "Scandinavian Airlines",
+          "iata": "SK"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Copenhagen"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
     "band": "Melvins",
     "date": "2027-05-15",
     "city": "Brussels",
@@ -28633,6 +32180,30 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Acid Arab",
+    "date": "2027-05-16",
+    "city": "Torcy",
+    "country": "FR",
+    "venue": "Plage De Torcy",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/0ez4TMxoMAmnU07qLGjn6b",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Torcy"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Torcy"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Brian Jonestown Massacre",
@@ -29188,6 +32759,30 @@
     "priority": ""
   },
   {
+    "band": "Earth Tongue",
+    "date": "2027-05-21",
+    "city": "Eindhoven",
+    "country": "NL",
+    "venue": "De Effenaar",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/4uJESidoFV1ZoMghYxiE4A",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Eindhoven"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Eindhoven"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "LTJ Bukem",
     "date": "2027-05-21",
     "city": "Bristol",
@@ -29384,6 +32979,30 @@
       "seasonal": false,
       "duration_minutes": null,
       "hub_city": "Scarborough"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
+    "band": "Kraftwerk",
+    "date": "2027-05-22",
+    "city": "Biebertal",
+    "country": "DE",
+    "venue": "LAB 3",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43583233-kraftwerk-at-lab-3",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Biebertal"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Biebertal"
     },
     "note": "",
     "priority": "2"
@@ -29626,6 +33245,82 @@
     "priority": ""
   },
   {
+    "band": "Flying Lotus",
+    "date": "2027-05-23",
+    "city": "London",
+    "country": "GB",
+    "venue": "Barbican",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43560294-flying-lotus-at-barbican",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Jet2.com",
+          "iata": "LS"
+        },
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "Wizz Air",
+          "iata": "W6"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "London"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "London"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "John Cooper Clarke",
+    "date": "2027-05-23",
+    "city": "Newcastle Upon Tyne",
+    "country": "GB",
+    "venue": "Pilgrim",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43584244-john-cooper-clarke-at-pilgrim",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Newcastle Upon Tyne"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Newcastle Upon Tyne"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
     "band": "Odyssey",
     "date": "2027-05-23",
     "city": "Wirral",
@@ -29774,6 +33469,30 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Earth Tongue",
+    "date": "2027-05-25",
+    "city": "Walton-on-trent",
+    "country": "GB",
+    "venue": "Catton Hall",
+    "fest": "FESTIVAL",
+    "source": "Songkick",
+    "url": "https://www.songkick.com/festivals/35856-bearded-theory/id/43446568-bearded-theory-festival-2027",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Walton-on-trent"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Walton-on-trent"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "John Cooper Clarke",
@@ -30099,6 +33818,30 @@
     },
     "note": "",
     "priority": ""
+  },
+  {
+    "band": "AHAB",
+    "date": "2027-05-28",
+    "city": "Buchenbach",
+    "country": "DE",
+    "venue": "Sportplatz",
+    "fest": "FESTIVAL",
+    "source": "Songkick",
+    "url": "https://www.songkick.com/festivals/2066069-boarstream-open-air/id/43591235-boarstream-open-air-2027",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Buchenbach"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Buchenbach"
+    },
+    "note": "",
+    "priority": "2"
   },
   {
     "band": "Allah-Las",
@@ -31329,6 +35072,30 @@
         }
       ],
       "hub_city": "Paris"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Lebanon Hanover",
+    "date": "2027-06-01",
+    "city": "Kallithéa",
+    "country": "GR",
+    "venue": "Ergostasio 35",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43592767-boy-harsher-at-ergostasio-35",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Kallithéa"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Kallithéa"
     },
     "note": "",
     "priority": ""
@@ -32826,6 +36593,30 @@
     "priority": ""
   },
   {
+    "band": "Leftfield",
+    "date": "2027-06-05",
+    "city": "Tunbridge Wells",
+    "country": "GB",
+    "venue": "The Forum",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/3AVTKOzb7Z5zEC9ZtBNCtX",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Tunbridge Wells"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Tunbridge Wells"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Odyssey",
     "date": "2027-06-05",
     "city": "Newark",
@@ -33185,6 +36976,30 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Clutch",
+    "date": "2027-06-08",
+    "city": "Luxembourg",
+    "country": "LU",
+    "venue": "Den Atelier",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43588557-clutch-at-den-atelier",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Luxembourg"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Luxembourg"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "DIIV",
@@ -34486,6 +38301,36 @@
     "priority": ""
   },
   {
+    "band": "Marilyn Manson",
+    "date": "2027-06-11",
+    "city": "Gdańsk",
+    "country": "PL",
+    "venue": "Polsat Plus Arena Gdańsk",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/2BryA0k9Wcmejr9FQrnDqj",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 85,
+      "carriers": [
+        {
+          "name": "Wizz Air",
+          "iata": "W6"
+        }
+      ],
+      "hub_city": "Gdańsk"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": 85,
+      "hub_city": "Gdańsk"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Pond",
     "date": "2027-06-11",
     "city": "Paris",
@@ -34701,6 +38546,36 @@
     "priority": "2"
   },
   {
+    "band": "Marilyn Manson",
+    "date": "2027-06-12",
+    "city": "Gdańsk",
+    "country": "PL",
+    "venue": "Polsat Plus Arena Gdańsk",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/17ZitrcB9iyoZTTM1d6sbO",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 85,
+      "carriers": [
+        {
+          "name": "Wizz Air",
+          "iata": "W6"
+        }
+      ],
+      "hub_city": "Gdańsk"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": 85,
+      "hub_city": "Gdańsk"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Odyssey",
     "date": "2027-06-12",
     "city": "Eastbourne",
@@ -34763,6 +38638,50 @@
     },
     "note": "",
     "priority": "top"
+  },
+  {
+    "band": "Public Enemy",
+    "date": "2027-06-12",
+    "city": "Oslo",
+    "country": "NO",
+    "venue": "Sofienbergparken",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/4hTozPCFq4Dbf21vYd7Aag",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 90,
+      "carriers": [
+        {
+          "name": "Norwegian Air Shuttle",
+          "iata": "DY"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Oslo"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 90,
+      "carriers": [
+        {
+          "name": "Norwegian Air Shuttle",
+          "iata": "DY"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Oslo"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Roni Size",
@@ -34966,6 +38885,30 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Marilyn Manson",
+    "date": "2027-06-13",
+    "city": "Kufstein",
+    "country": "AT",
+    "venue": "Kufstein Festung",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43581410-marilyn-manson-at-kufstein-festung",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Kufstein"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Kufstein"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Odyssey",
@@ -35366,6 +39309,30 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Marilyn Manson",
+    "date": "2027-06-15",
+    "city": "Lyon",
+    "country": "FR",
+    "venue": "Halle Tony Garnier",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43580507-marilyn-manson-at-halle-tony-garnier",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Lyon"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Lyon"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Oh Sees",
@@ -35966,6 +39933,30 @@
     "priority": "2"
   },
   {
+    "band": "Earth Tongue",
+    "date": "2027-06-17",
+    "city": "Clisson",
+    "country": "FR",
+    "venue": "Hellfest",
+    "fest": "FESTIVAL",
+    "source": "Songkick",
+    "url": "https://www.songkick.com/festivals/1488-hellfest/id/43541664-hellfest-2027",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Clisson"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Clisson"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "IDLES",
     "date": "2027-06-17",
     "city": "Clisson",
@@ -36124,6 +40115,30 @@
     },
     "note": "",
     "priority": "top"
+  },
+  {
+    "band": "Queens of the Stone Age",
+    "date": "2027-06-17",
+    "city": "Santiago de Compostela",
+    "country": "ES",
+    "venue": "Monte do Gozo",
+    "fest": "FESTIVAL",
+    "source": "Songkick",
+    "url": "https://www.songkick.com/festivals/2241174-o-son-do-camino/id/43581829-o-son-do-camio-2027",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Santiago de Compostela"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Santiago de Compostela"
+    },
+    "note": "",
+    "priority": "2"
   },
   {
     "band": "Roni Size",
@@ -36392,6 +40407,30 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Marilyn Manson",
+    "date": "2027-06-18",
+    "city": "Clisson",
+    "country": "FR",
+    "venue": "Hellfest Festival",
+    "fest": null,
+    "source": "Bandsintown",
+    "url": "https://www.bandsintown.com/e/109307466?app_id=js_hoholabs.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Clisson"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Clisson"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Nazareth",
@@ -37732,6 +41771,30 @@
     "priority": ""
   },
   {
+    "band": "Ezra Collective",
+    "date": "2027-06-23",
+    "city": "Pilton",
+    "country": "GB",
+    "venue": "Worthy Farm",
+    "fest": "FESTIVAL",
+    "source": "Songkick",
+    "url": "https://www.songkick.com/festivals/585-glastonbury/id/43524341-glastonbury-festival-2027",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Pilton"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Pilton"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "King Gizzard & The Lizard Wizard",
     "date": "2027-06-23",
     "city": "Pilton",
@@ -38177,23 +42240,23 @@
   {
     "band": "Body Count",
     "date": "2027-06-25",
-    "city": "South Tyrol",
-    "country": "IT",
-    "venue": "Ex NATO-Basis Natz-Schabs",
-    "fest": null,
-    "source": "Spotify",
-    "url": "https://open.spotify.com/concert/5BUrc4zg5mC6sePo3lT2Bb",
+    "city": "Münster",
+    "country": "DE",
+    "venue": "Am Hawerkamp",
+    "fest": "FESTIVAL",
+    "source": "Songkick",
+    "url": "https://www.songkick.com/festivals/1477973-vainstream/id/43295134-vainstream-2027",
     "flightTLL": {
       "direct": false,
       "seasonal": false,
       "duration_minutes": null,
-      "hub_city": "South Tyrol"
+      "hub_city": "Münster"
     },
     "flightRIX": {
       "direct": false,
       "seasonal": false,
       "duration_minutes": null,
-      "hub_city": "South Tyrol"
+      "hub_city": "Münster"
     },
     "note": "",
     "priority": "2"
@@ -38428,6 +42491,30 @@
     "priority": ""
   },
   {
+    "band": "Ezra Collective",
+    "date": "2027-06-26",
+    "city": "Roskilde",
+    "country": "DK",
+    "venue": "Roskilde Festival",
+    "fest": "FESTIVAL",
+    "source": "Songkick",
+    "url": "https://www.songkick.com/festivals/920-roskilde/id/43443130-roskilde-festival-2027",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Roskilde"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Roskilde"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Fontaines D.C.",
     "date": "2027-06-26",
     "city": "Slane",
@@ -38450,6 +42537,30 @@
     },
     "note": "",
     "priority": "top"
+  },
+  {
+    "band": "Marilyn Manson",
+    "date": "2027-06-26",
+    "city": "Neustadt Am Rübenberge",
+    "country": "DE",
+    "venue": "Filmnächte am Elbufer",
+    "fest": null,
+    "source": "Bandsintown",
+    "url": "https://www.bandsintown.com/e/109301848?app_id=js_hoholabs.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Neustadt Am Rübenberge"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Neustadt Am Rübenberge"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Pendulum",
@@ -38671,6 +42782,30 @@
         }
       ],
       "hub_city": "Paris"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Marilyn Manson",
+    "date": "2027-06-27",
+    "city": "Stuttgart",
+    "country": "DE",
+    "venue": "Porsche Arena",
+    "fest": null,
+    "source": "Bandsintown",
+    "url": "https://www.bandsintown.com/e/109301853?app_id=js_hoholabs.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Stuttgart"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Stuttgart"
     },
     "note": "",
     "priority": ""
@@ -39506,23 +43641,23 @@
   {
     "band": "Spoon",
     "date": "2027-07-01",
-    "city": "Beuningen Gld",
+    "city": "Beuningen",
     "country": "NL",
-    "venue": "Beuningen Gld",
+    "venue": "Groene Heuvels",
     "fest": "FESTIVAL",
-    "source": "Ticketmaster",
-    "url": "https://www.ticketmaster.nl/event/down-the-rabbit-hole-2027-festivalticket-tickets/1273618088?language=en-us",
+    "source": "Bandsintown",
+    "url": "https://www.bandsintown.com/e/1041134807?app_id=js_hoholabs.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
     "flightTLL": {
       "direct": false,
       "seasonal": false,
       "duration_minutes": null,
-      "hub_city": "Beuningen Gld"
+      "hub_city": "Beuningen"
     },
     "flightRIX": {
       "direct": false,
       "seasonal": false,
       "duration_minutes": null,
-      "hub_city": "Beuningen Gld"
+      "hub_city": "Beuningen"
     },
     "note": "",
     "priority": ""
@@ -39626,23 +43761,53 @@
   {
     "band": "Weyes Blood",
     "date": "2027-07-01",
-    "city": "Beuningen Gld",
+    "city": "Beuningen",
     "country": "NL",
-    "venue": "Beuningen Gld",
-    "fest": "FESTIVAL",
-    "source": "Ticketmaster",
-    "url": "https://www.ticketmaster.nl/event/down-the-rabbit-hole-2027-festivalticket-tickets/1273618088?language=en-us",
+    "venue": "Groene Heuvels",
+    "fest": null,
+    "source": "Bandsintown",
+    "url": "https://www.bandsintown.com/e/1041135962?app_id=js_hoholabs.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
     "flightTLL": {
       "direct": false,
       "seasonal": false,
       "duration_minutes": null,
-      "hub_city": "Beuningen Gld"
+      "hub_city": "Beuningen"
     },
     "flightRIX": {
       "direct": false,
       "seasonal": false,
       "duration_minutes": null,
-      "hub_city": "Beuningen Gld"
+      "hub_city": "Beuningen"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
+    "band": "Alice Cooper",
+    "date": "2027-07-02",
+    "city": "Madrid",
+    "country": "ES",
+    "venue": "Parque Enrique Tierno Galván",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/1GlSJaYd0PSj2P5sAtCPRc",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": 250,
+      "hub_city": "Madrid"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 250,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Madrid"
     },
     "note": "",
     "priority": "2"
@@ -39720,6 +43885,61 @@
     "priority": ""
   },
   {
+    "band": "Death in Vegas",
+    "date": "2027-07-02",
+    "city": "Turin",
+    "country": "IT",
+    "venue": "Parco Dora",
+    "fest": "FESTIVAL",
+    "source": "Songkick",
+    "url": "https://www.songkick.com/festivals/781469-kappa-futurfestival/id/43582411-kappa-futurfestival-2027",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": 175,
+      "hub_city": "Turin"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": true,
+      "duration_minutes": 175,
+      "seasonal_months": "Dec–Feb",
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Turin"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
+    "band": "Earth, Wind & Fire",
+    "date": "2027-07-02",
+    "city": "Lewes",
+    "country": "GB",
+    "venue": "Glynde Place",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/3UQM2TtwhNecDWJB5rShL1",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Lewes"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Lewes"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Iggy Pop",
     "date": "2027-07-02",
     "city": "Gdynia",
@@ -39763,6 +43983,37 @@
       "seasonal": false,
       "duration_minutes": null,
       "hub_city": "Klam"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Modeselektor",
+    "date": "2027-07-02",
+    "city": "Turin",
+    "country": "IT",
+    "venue": "Parco Dora",
+    "fest": "FESTIVAL",
+    "source": "Songkick",
+    "url": "https://www.songkick.com/festivals/781469-kappa-futurfestival/id/43582411-kappa-futurfestival-2027",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": 175,
+      "hub_city": "Turin"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": true,
+      "duration_minutes": 175,
+      "seasonal_months": "Dec–Feb",
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Turin"
     },
     "note": "",
     "priority": ""
@@ -39816,30 +44067,6 @@
     "priority": "2"
   },
   {
-    "band": "Spoon",
-    "date": "2027-07-02",
-    "city": "Beuningen",
-    "country": "NL",
-    "venue": "Groene Heuvels",
-    "fest": "FESTIVAL",
-    "source": "Songkick",
-    "url": "https://www.songkick.com/festivals/79961-down-the-rabbit-hole/id/43536171-down-the-rabbit-hole-2027",
-    "flightTLL": {
-      "direct": false,
-      "seasonal": false,
-      "duration_minutes": null,
-      "hub_city": "Beuningen"
-    },
-    "flightRIX": {
-      "direct": false,
-      "seasonal": false,
-      "duration_minutes": null,
-      "hub_city": "Beuningen"
-    },
-    "note": "",
-    "priority": ""
-  },
-  {
     "band": "The Exploited",
     "date": "2027-07-02",
     "city": "Hünxe",
@@ -39862,30 +44089,6 @@
     },
     "note": "",
     "priority": ""
-  },
-  {
-    "band": "Weyes Blood",
-    "date": "2027-07-02",
-    "city": "Beuningen",
-    "country": "NL",
-    "venue": "Groene Heuvels",
-    "fest": "FESTIVAL",
-    "source": "Songkick",
-    "url": "https://www.songkick.com/festivals/79961-down-the-rabbit-hole/id/43536171-down-the-rabbit-hole-2027",
-    "flightTLL": {
-      "direct": false,
-      "seasonal": false,
-      "duration_minutes": null,
-      "hub_city": "Beuningen"
-    },
-    "flightRIX": {
-      "direct": false,
-      "seasonal": false,
-      "duration_minutes": null,
-      "hub_city": "Beuningen"
-    },
-    "note": "",
-    "priority": "2"
   },
   {
     "band": "alt-J",
@@ -40032,6 +44235,36 @@
     },
     "note": "",
     "priority": "top"
+  },
+  {
+    "band": "Igorrr",
+    "date": "2027-07-03",
+    "city": "Lisbon",
+    "country": "PT",
+    "venue": "LAV - Lisboa Ao Vivo",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43581175-igorrr-at-lav-lisboa-ao-vivo",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": 280,
+      "hub_city": "Lisbon"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 280,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Lisbon"
+    },
+    "note": "",
+    "priority": "2"
   },
   {
     "band": "Jazzanova",
@@ -40243,6 +44476,50 @@
     "priority": "top"
   },
   {
+    "band": "Alice Cooper",
+    "date": "2027-07-04",
+    "city": "Barcelona",
+    "country": "ES",
+    "venue": "Parc de Can Zam",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/6cEbe5RlfkD4NX8rT1FRl6",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 240,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Barcelona"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 240,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Barcelona"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
     "band": "Fontaines D.C.",
     "date": "2027-07-04",
     "city": "Manchester",
@@ -40326,6 +44603,30 @@
     },
     "note": "",
     "priority": ""
+  },
+  {
+    "band": "Pixies",
+    "date": "2027-07-04",
+    "city": "Istres",
+    "country": "FR",
+    "venue": "Pavillon de Grignan",
+    "fest": null,
+    "source": "Bandsintown",
+    "url": "https://www.bandsintown.com/e/109305658?app_id=js_hoholabs.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Istres"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Istres"
+    },
+    "note": "",
+    "priority": "2"
   },
   {
     "band": "Tame Impala",
@@ -40688,6 +44989,36 @@
     "priority": "2"
   },
   {
+    "band": "Ezra Collective",
+    "date": "2027-07-07",
+    "city": "Madrid",
+    "country": "ES",
+    "venue": "Iberdrola Music",
+    "fest": "FESTIVAL",
+    "source": "Songkick",
+    "url": "https://www.songkick.com/festivals/1481913-mad-cool/id/43541695-mad-cool-festival-2027",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": 250,
+      "hub_city": "Madrid"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 250,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Madrid"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "IDLES",
     "date": "2027-07-07",
     "city": "Madrid",
@@ -40851,6 +45182,50 @@
       "seasonal": false,
       "duration_minutes": null,
       "hub_city": "Bilbao"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-07-08",
+    "city": "Barcelona",
+    "country": "ES",
+    "venue": "Parc del Fòrum",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/5dZkJ7MKGmDpmvgB7aHWMH",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 240,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Barcelona"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 240,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Barcelona"
     },
     "note": "",
     "priority": ""
@@ -41037,6 +45412,74 @@
         }
       ],
       "hub_city": "Madrid"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Alice Cooper",
+    "date": "2027-07-09",
+    "city": "Córdoba",
+    "country": "ES",
+    "venue": "Teatro Axerquía",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/2PWcpTXRvQ26MJ3ptVfdoI",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Córdoba"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Córdoba"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-07-09",
+    "city": "Barcelona",
+    "country": "ES",
+    "venue": "Parc del Fòrum",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/5z0LLCSPuodgi1sasyvitC",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 240,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Barcelona"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 240,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Barcelona"
     },
     "note": "",
     "priority": ""
@@ -41474,6 +45917,30 @@
     "priority": "2"
   },
   {
+    "band": "Buzzcocks",
+    "date": "2027-07-10",
+    "city": "Newcastle-under-lyme",
+    "country": "GB",
+    "venue": "The Rigger",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43370436-buzzcocks-at-rigger",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Newcastle-under-lyme"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Newcastle-under-lyme"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Fuzz",
     "date": "2027-07-10",
     "city": "Bristol",
@@ -41493,6 +45960,30 @@
       "seasonal": false,
       "duration_minutes": null,
       "hub_city": "Bristol"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
+    "band": "Igorrr",
+    "date": "2027-07-10",
+    "city": "La Rochelle",
+    "country": "FR",
+    "venue": "La Sirène",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43581478-igorrr-at-la-sirene",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "La Rochelle"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "La Rochelle"
     },
     "note": "",
     "priority": "2"
@@ -41725,6 +46216,30 @@
     "priority": "top"
   },
   {
+    "band": "Massive Attack",
+    "date": "2027-07-11",
+    "city": "Μαρκόπουλο",
+    "country": "GR",
+    "venue": "Markopoulo Complex",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/41KUiEsOaO694aQkk2LOme",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Μαρκόπουλο"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Μαρκόπουλο"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Public Image Limited",
     "date": "2027-07-11",
     "city": "Knislinge",
@@ -41865,6 +46380,37 @@
     "priority": "2"
   },
   {
+    "band": "Ezra Collective",
+    "date": "2027-07-13",
+    "city": "Turin",
+    "country": "IT",
+    "venue": "Parco Certosa Reale",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43572110-ezra-collective-at-parco-certosa-reale",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": 175,
+      "hub_city": "Turin"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": true,
+      "duration_minutes": 175,
+      "seasonal_months": "Dec–Feb",
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Turin"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Limp Bizkit",
     "date": "2027-07-13",
     "city": "Rho",
@@ -42001,6 +46547,36 @@
     "priority": ""
   },
   {
+    "band": "Massive Attack",
+    "date": "2027-07-14",
+    "city": "Sofia",
+    "country": "BG",
+    "venue": "Sofia Airport Park",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43592910-massive-attack-at-sofia-airport-park",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": 155,
+      "hub_city": "Sofia"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 155,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Sofia"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Odyssey",
     "date": "2027-07-14",
     "city": "Barnstaple",
@@ -42099,6 +46675,30 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-07-15",
+    "city": "Perugia",
+    "country": "IT",
+    "venue": "Arena Santa Giuliana",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43576240-ezra-collective-at-arena-santa-giuliana",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Perugia"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Perugia"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Jamiroquai",
@@ -42384,6 +46984,46 @@
       "seasonal": false,
       "duration_minutes": null,
       "hub_city": "Northeim"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Massive Attack",
+    "date": "2027-07-16",
+    "city": "Athens",
+    "country": "GR",
+    "venue": "Markopoulo Complex",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43592783-massive-attack-at-markopoulo-complex",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 215,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Athens"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 215,
+      "carriers": [
+        {
+          "name": "Aegean Airlines",
+          "iata": "A3"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Athens"
     },
     "note": "",
     "priority": ""
@@ -42994,6 +47634,54 @@
     "priority": "2"
   },
   {
+    "band": "Sofie Birch",
+    "date": "2027-07-22",
+    "city": "Exeter",
+    "country": "GB",
+    "venue": "Great Fulford",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/2u04HVfYPuGeryNWyxOBSR",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Exeter"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Exeter"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Jamiroquai",
+    "date": "2027-07-23",
+    "city": "MODENA",
+    "country": "IT",
+    "venue": "Piazza Roma",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/0mHqGPePBv1iTW5vk2QEl4",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "MODENA"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "MODENA"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Limp Bizkit",
     "date": "2027-07-23",
     "city": "Gemeinde Bruck An Der Leitha",
@@ -43326,6 +48014,30 @@
     "priority": "2"
   },
   {
+    "band": "Six Feet Under",
+    "date": "2027-07-25",
+    "city": "Wroclaw",
+    "country": "PL",
+    "venue": "Zaklęte Rewiry",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/0BMeEDhE8RkDfub66WDgIF",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Wroclaw"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Wroclaw"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Kevin Morby",
     "date": "2027-07-26",
     "city": "Stockport",
@@ -43348,6 +48060,30 @@
     },
     "note": "",
     "priority": ""
+  },
+  {
+    "band": "Morcheeba",
+    "date": "2027-07-26",
+    "city": "MARCIAC",
+    "country": "FR",
+    "venue": "Chapiteau",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/4B1uiZxJ1Ni4fLtGLUOkYS",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "MARCIAC"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "MARCIAC"
+    },
+    "note": "",
+    "priority": "2"
   },
   {
     "band": "Kevin Morby",
@@ -43533,6 +48269,30 @@
         }
       ],
       "hub_city": "Dublin"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Kruder & Dorfmeister",
+    "date": "2027-07-28",
+    "city": "Bremen",
+    "country": "DE",
+    "venue": "Seebühne Bremen",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/63kMZRjcf3g3QNGO7N8R7E",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Bremen"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Bremen"
     },
     "note": "",
     "priority": ""
@@ -43990,6 +48750,82 @@
     "priority": ""
   },
   {
+    "band": "The Obsessed",
+    "date": "2027-07-31",
+    "city": "Segrate",
+    "country": "IT",
+    "venue": "Circolo Magnolia (Indoor)",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43582083-obsessed-at-circolo-magnolia",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Segrate"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Segrate"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-08-01",
+    "city": "London",
+    "country": "GB",
+    "venue": "Burgess Park",
+    "fest": "FESTIVAL",
+    "source": "Songkick",
+    "url": "https://www.songkick.com/festivals/2462194-jazz-cafe/id/43543605-jazz-cafe-2027",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Jet2.com",
+          "iata": "LS"
+        },
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "Wizz Air",
+          "iata": "W6"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "London"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 180,
+      "carriers": [
+        {
+          "name": "Ryanair",
+          "iata": "FR"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "London"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Kool & The Gang",
     "date": "2027-08-01",
     "city": "Saint Minver",
@@ -44226,6 +49062,78 @@
     "priority": "2"
   },
   {
+    "band": "Ezra Collective",
+    "date": "2027-08-04",
+    "city": "Newquay",
+    "country": "GB",
+    "venue": "Watergate Bay",
+    "fest": "FESTIVAL",
+    "source": "Songkick",
+    "url": "https://www.songkick.com/festivals/115561-boardmasters/id/43527494-boardmasters-festival-2027",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Newquay"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Newquay"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Morcheeba",
+    "date": "2027-08-04",
+    "city": "Zofingen",
+    "country": "CH",
+    "venue": "Heitere Open Air",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43584025-ub40-at-heitere-open-air",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Zofingen"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Zofingen"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
+    "band": "D'Sound",
+    "date": "2027-08-05",
+    "city": "Kristiansand",
+    "country": "NO",
+    "venue": "Posebyhaven Scene",
+    "fest": null,
+    "source": "Bandsintown",
+    "url": "https://www.bandsintown.com/e/1041147138?app_id=js_hoholabs.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Kristiansand"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Kristiansand"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "Decapitated",
     "date": "2027-08-05",
     "city": "Walton-on-trent",
@@ -44409,6 +49317,30 @@
         }
       ],
       "hub_city": "Oslo"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Earth Tongue",
+    "date": "2027-08-06",
+    "city": "Beelen",
+    "country": "DE",
+    "venue": "Fliesenstudio Hartmann",
+    "fest": "FESTIVAL",
+    "source": "Songkick",
+    "url": "https://www.songkick.com/festivals/250383-krach-am-bach/id/43486214-krach-am-bach-2027",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Beelen"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Beelen"
     },
     "note": "",
     "priority": ""
@@ -44700,6 +49632,66 @@
     },
     "note": "",
     "priority": "2"
+  },
+  {
+    "band": "Kevin Morby",
+    "date": "2027-08-09",
+    "city": "Hamburg",
+    "country": "DE",
+    "venue": "Mojo Club",
+    "fest": null,
+    "source": "Songkick",
+    "url": "https://www.songkick.com/concerts/43581259-kevin-morby-at-mojo-club",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 115,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Hamburg"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 115,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Hamburg"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "Ezra Collective",
+    "date": "2027-08-11",
+    "city": "Winchester",
+    "country": "GB",
+    "venue": "Matterley Basin Grand Prix track",
+    "fest": null,
+    "source": "Spotify",
+    "url": "https://open.spotify.com/concert/6Sx7rX5EnYCLPmlnMzvMg3",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Winchester"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Winchester"
+    },
+    "note": "",
+    "priority": ""
   },
   {
     "band": "Fontaines D.C.",
@@ -45456,6 +50448,42 @@
     "priority": "2"
   },
   {
+    "band": "Ezra Collective",
+    "date": "2027-08-20",
+    "city": "Biddinghuizen",
+    "country": "NL",
+    "venue": "Evenemententerrein Walibi",
+    "fest": "FESTIVAL",
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.nl/event/lowlands-2027-festivalticket-tickets/1389736774?language=en-us",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 150,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Amsterdam"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 150,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Amsterdam"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
     "band": "IDLES",
     "date": "2027-08-20",
     "city": "Trondheim",
@@ -45593,6 +50621,36 @@
       "seasonal": false,
       "duration_minutes": null,
       "hub_city": "Szczecin"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "UNKLE",
+    "date": "2027-08-20",
+    "city": "Yerevan",
+    "country": "AM",
+    "venue": "Yerevan Park",
+    "fest": "FESTIVAL",
+    "source": "Songkick",
+    "url": "https://www.songkick.com/festivals/3820445-outloud-yerevan/id/43595366-outloud-festival-yerevan-2027",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": 240,
+      "hub_city": "Yerevan"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 240,
+      "carriers": [
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Yerevan"
     },
     "note": "",
     "priority": ""
@@ -46247,6 +51305,50 @@
       "seasonal": false,
       "duration_minutes": null,
       "hub_city": "Brighton"
+    },
+    "note": "",
+    "priority": ""
+  },
+  {
+    "band": "D'Sound",
+    "date": "2027-09-04",
+    "city": "Oslo",
+    "country": "NO",
+    "venue": "Rockefeller",
+    "fest": null,
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.no/event/dsound-spice-of-life-30-ar-tickets/115909795?language=en-us",
+    "flightTLL": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 90,
+      "carriers": [
+        {
+          "name": "Norwegian Air Shuttle",
+          "iata": "DY"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Oslo"
+    },
+    "flightRIX": {
+      "direct": true,
+      "seasonal": false,
+      "duration_minutes": 90,
+      "carriers": [
+        {
+          "name": "Norwegian Air Shuttle",
+          "iata": "DY"
+        },
+        {
+          "name": "airBaltic",
+          "iata": "BT"
+        }
+      ],
+      "hub_city": "Oslo"
     },
     "note": "",
     "priority": ""
@@ -49324,6 +54426,54 @@
       "seasonal": false,
       "duration_minutes": null,
       "hub_city": "CALUIRE ET CUIRE"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
+    "band": "Jethro Tull",
+    "date": "2027-11-26",
+    "city": "Bydgoszcz",
+    "country": "PL",
+    "venue": "Grupa Moderator Arena",
+    "fest": null,
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.pl/event/jethro-tull-the-curiosity-tour-tickets/860630521?language=en-us",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Bydgoszcz"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Bydgoszcz"
+    },
+    "note": "",
+    "priority": "2"
+  },
+  {
+    "band": "Jethro Tull",
+    "date": "2027-11-27",
+    "city": "Wroclaw",
+    "country": "PL",
+    "venue": "Narodowe Forum Muzyki",
+    "fest": null,
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.pl/event/jethro-tull-the-curiosity-tour-tickets/1323798159?language=en-us",
+    "flightTLL": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Wroclaw"
+    },
+    "flightRIX": {
+      "direct": false,
+      "seasonal": false,
+      "duration_minutes": null,
+      "hub_city": "Wroclaw"
     },
     "note": "",
     "priority": "2"
