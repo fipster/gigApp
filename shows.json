@@ -977,7 +977,7 @@
     "priority": "2"
   },
   {
-    "band": "U-Ziq",
+    "band": "µ-Ziq",
     "date": "2027-01-16",
     "city": "Alicante",
     "country": "ES",
@@ -985,40 +985,6 @@
     "fest": null,
     "source": "Bandsintown",
     "url": "https://www.bandsintown.com/e/1041323512?app_id=js_hoholabs.com&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
-    "flightTLL": {
-      "direct": false,
-      "seasonal": false,
-      "duration_minutes": 255,
-      "hub_city": "Alicante"
-    },
-    "flightRIX": {
-      "direct": true,
-      "seasonal": false,
-      "duration_minutes": 255,
-      "carriers": [
-        {
-          "name": "Norwegian Air Shuttle",
-          "iata": "DY"
-        },
-        {
-          "name": "airBaltic",
-          "iata": "BT"
-        }
-      ],
-      "hub_city": "Alicante"
-    },
-    "note": "",
-    "priority": ""
-  },
-  {
-    "band": "µ-Ziq",
-    "date": "2027-01-16",
-    "city": "Alicante",
-    "country": "ES",
-    "venue": "Cc Las Cigarreras",
-    "fest": null,
-    "source": "Songkick",
-    "url": "https://www.songkick.com/concerts/43587263-uziq-at-cc-las-cigarreras",
     "flightTLL": {
       "direct": false,
       "seasonal": false,
