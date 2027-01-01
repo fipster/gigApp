@@ -19,6 +19,12 @@ bookable date (found via a *CANCELLED* Crowbar @ Wrocław listing that
 had made it into shows.json). This filter only applies going forward --
 a re-scrape is what actually removes an already-imported cancelled show,
 not this fix by itself.
+
+Different acts can share a name (Tosca the duo and Tosca the opera), and
+Ticketmaster sometimes attaches an event to the wrong one (Gaelic football's
+"Down v Tyrone" to the band Down). So the act listed under Music is
+preferred, and sports events are always skipped. Two music acts with the same
+name can't be told apart here -- that's what wrong_matches.json is for.
 """
 
 import json
@@ -74,6 +80,13 @@ def api_get(path, params, retries=MAX_RATE_LIMIT_RETRIES):
         return None
 
 
+def segment(item):
+    # Ticketmaster's top-level category of an act or event: "Music",
+    # "Sports", "Arts & Theatre", ... ("" if it has none)
+    classification = (item.get("classifications") or [{}])[0]
+    return (classification.get("segment") or {}).get("name") or ""
+
+
 def find_attraction_id(artist):
     """Returns (attraction_id_or_None, error_occurred). error_occurred
     distinguishes a real request failure from a genuine "no such attraction"
@@ -83,10 +96,11 @@ def find_attraction_id(artist):
     if data is None:
         return None, True
     attractions = (data.get("_embedded") or {}).get("attractions") or []
-    for a in attractions:
-        if a.get("name", "").strip().lower() == artist.strip().lower():
-            return a["id"], False
-    return None, False
+    same_name = [a for a in attractions if a.get("name", "").strip().lower() == artist.strip().lower()
+                 and segment(a) != "Sports"]
+    # sorted() is stable: Ticketmaster's own order decides within each group
+    same_name.sort(key=lambda a: segment(a) != "Music")
+    return (same_name[0]["id"] if same_name else None), False
 
 
 def fetch_events(attraction_id):
@@ -118,7 +132,7 @@ def to_show(artist, event):
     # Crowbar @ Wrocław listing, and confirmed rescheduled shows carry their
     # old date in this same field via scrape_songkick.py's equivalent fix).
     status_code = ((event.get("dates") or {}).get("status") or {}).get("code") or ""
-    if status_code in ("cancelled", "postponed", "rescheduled"):
+    if status_code in ("cancelled", "postponed", "rescheduled") or segment(event) == "Sports":
         return None
 
     venues = (event.get("_embedded") or {}).get("venues") or [{}]

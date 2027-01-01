@@ -17,6 +17,7 @@ from unittest import mock
 
 import scrape_piletilevi
 import scrape_skene
+import scrape_ticketmaster
 import shows_common as common
 
 
@@ -325,6 +326,50 @@ class PiletileviTests(unittest.TestCase):
         for overrides in ({"eventStatus": "https://schema.org/EventCancelled"}, {"startDate": "2020-01-01"},
                           {"location": {"address": {"addressLocality": "Austin", "addressCountry": "US"}}}):
             self.assertIsNone(scrape_piletilevi.to_show("Morcheeba", self.make_event(**overrides), "u"))
+
+
+
+class WrongMatchTests(unittest.TestCase):
+    RULES = {"Vana": {"only_countries": ["EE"]}, "Down": {"not_text": ["pairc"]}}
+
+    def wrong(self, band, country="GB", venue="", url=""):
+        with mock.patch.object(common, "WRONG_MATCHES", self.RULES):
+            return common.is_wrong_match({"band": band, "country": country, "venue": venue, "url": url})
+
+    def test_only_countries(self):
+        self.assertTrue(self.wrong("Vana", "GB"))
+        self.assertFalse(self.wrong("Vana", "EE"))
+
+    def test_not_text_checks_venue_and_link_ignoring_case_and_accents(self):
+        self.assertTrue(self.wrong("Down", venue="Páirc Esler"))
+        self.assertTrue(self.wrong("Down", url="https://x.ie/PAIRC-esler"))
+        self.assertFalse(self.wrong("Down", venue="Donington Park"))
+
+    def test_other_artists_are_untouched(self):
+        self.assertFalse(self.wrong("Vanar", "GB", venue="Pairc Esler"))
+
+
+class TicketmasterSegmentTests(unittest.TestCase):
+    def act(self, id, segment, name="Tosca"):
+        return {"id": id, "name": name, "classifications": [{"segment": {"name": segment}}]}
+
+    def find(self, *acts):
+        with mock.patch.object(scrape_ticketmaster, "api_get", lambda *a: {"_embedded": {"attractions": list(acts)}}):
+            return scrape_ticketmaster.find_attraction_id("Tosca")[0]
+
+    def test_music_act_beats_an_earlier_one_of_another_kind(self):
+        self.assertEqual(self.find(self.act("opera", "Arts & Theatre"), self.act("duo", "Music"), self.act("duo2", "Music")), "duo")
+
+    def test_non_music_act_is_used_if_it_is_the_only_one_but_never_sports(self):
+        self.assertEqual(self.find(self.act("poet", "Arts & Theatre")), "poet")
+        self.assertEqual(self.find({"id": "bare", "name": "Tosca"}), "bare")
+        self.assertIsNone(self.find(self.act("team", "Sports")))
+
+    def test_sports_events_are_skipped(self):
+        event = {"name": "x", "dates": {"start": {"localDate": "2999-01-01"}}, "url": "u",
+                 "_embedded": {"venues": [{"name": "V", "city": {"name": "Newry"}, "country": {"countryCode": "GB"}}]}}
+        self.assertIsNotNone(scrape_ticketmaster.to_show("Down", event))
+        self.assertIsNone(scrape_ticketmaster.to_show("Down", {**event, "classifications": [{"segment": {"name": "Sports"}}]}))
 
 
 if __name__ == "__main__":

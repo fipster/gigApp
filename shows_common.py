@@ -22,6 +22,7 @@ ARTIST_STATUS_JSON = "artist_status.json"
 ARTISTS_CSV = "artists.csv"
 CITY_NAME_ALIASES_JSON = "city_name_aliases.json"
 BAND_NAME_ALIASES_JSON = "band_name_aliases.json"
+WRONG_MATCHES_JSON = "wrong_matches.json"
 
 with open(COUNTRIES_JSON, encoding="utf-8") as f:
     ALLOWED_COUNTRIES = json.load(f).keys()
@@ -33,6 +34,9 @@ CITY_NAME_ALIASES = {k: v for k, v in _city_aliases_raw.items() if not k.startsw
 with open(BAND_NAME_ALIASES_JSON, encoding="utf-8") as f:
     _band_aliases_raw = json.load(f)
 BAND_NAME_ALIASES = {k: v for k, v in _band_aliases_raw.items() if not k.startswith("_")}
+
+with open(WRONG_MATCHES_JSON, encoding="utf-8") as f:
+    WRONG_MATCHES = {k: v for k, v in json.load(f).items() if not k.startswith("_")}
 
 # placeholder flight info for scrapers that don't compute it themselves --
 # enrich_flights.py fills in the real values afterward
@@ -245,9 +249,22 @@ def load_shows(path=SHOWS_JSON):
     return []
 
 
+def is_wrong_match(show):
+    # a show by a different act that shares its name with one in
+    # artists.csv -- see wrong_matches.json's _comment
+    rule = WRONG_MATCHES.get(normalize_band(show["band"]))
+    if not rule:
+        return False
+    if "only_countries" in rule and show["country"] not in rule["only_countries"]:
+        return True
+    text = unicodedata.normalize("NFKD", f"{show.get('venue') or ''} {show.get('url') or ''}")
+    text = "".join(c for c in text if not unicodedata.combining(c)).casefold()
+    return any(t.casefold() in text for t in rule.get("not_text", []))
+
+
 def save_shows(shows, path=SHOWS_JSON):
     today = date.today().isoformat()
-    result = sorted((s for s in shows if s["date"] >= today), key=lambda s: (s["date"], s["band"]))
+    result = sorted((s for s in shows if s["date"] >= today and not is_wrong_match(s)), key=lambda s: (s["date"], s["band"]))
     for s in result:
         s["city"] = normalize_city(s["city"])
         s["band"] = normalize_band(s["band"])

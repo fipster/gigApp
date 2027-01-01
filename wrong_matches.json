@@ -1,0 +1,15 @@
+{
+  "_comment": "Blocks shows that belong to a different act with the same name as one in artists.csv. Applied by shows_common.save_shows() to every source, so a blocked show is removed and doesn't come back. Per artist (name as in artists.csv), either or both of: 'only_countries' -- keep shows in these countries only; 'not_text' -- drop shows whose venue or link contains any of these (case and accents ignored). 'why' is just a note.",
+  "Vana": {
+    "only_countries": ["EE"],
+    "why": "The Estonian Vana. There's also VANA from New Zealand, who tours Europe (e.g. with Northlane in April 2027)."
+  },
+  "Down": {
+    "not_text": ["pairc", "wexford park", "football-league"],
+    "why": "The US metal band. Down is also an Irish county whose Gaelic football matches get listed under the band."
+  },
+  "Tosca": {
+    "not_text": ["teatro", "opera"],
+    "why": "The Vienna duo. Not Puccini's opera, nor the Italian singer Tosca, who tours theatres."
+  }
+}

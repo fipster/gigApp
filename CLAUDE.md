@@ -107,6 +107,11 @@ across sources by `(band, date, city, country)` -- see
 `shows_common.show_key()` and the two resolvers that run after all
 scrapers finish (`resolve_same_date_conflicts`, `resolve_festival_duplicates`).
 
+**`wrong_matches.json`**: blocks shows by a different act that shares its name
+with one in `artists.csv` (e.g. only keep Vana's shows in Estonia). Applied in
+`shows_common.save_shows()`, so for every source; the format is in the file's
+`_comment`. Check it first when an artist gets implausible shows.
+
 **Region allowlist**: `countries.json` tags every country with a `region`
 (`europe`/`middle_east`/`africa`); `shows_common.ALLOWED_COUNTRIES` is just
 that file's key set. Every scraper filters shows to this allowlist -- it's
