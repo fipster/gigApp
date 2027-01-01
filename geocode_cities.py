@@ -1,9 +1,13 @@
 """
 Looks up latitude/longitude for every unique (city, country) pair
 currently in shows.json and writes them to city_coordinates.json, for
-map-plotting. This is a standalone utility, not part of run_scrapers.py --
-it only needs to run when a scrape adds a city that isn't in
-city_coordinates.json yet, not on every scraper run.
+map-plotting. run_scrapers.py runs this last, so new cities get a place on
+the map automatically; it can also be run on its own.
+
+Each new city is printed with the place it was matched to. Worth a glance
+after a run: two places can share a name (there are several Piltons in
+England). To correct one, edit its entry in city_coordinates.json -- it's
+never looked up again once it's there.
 
 Uses OpenStreetMap's free Nominatim geocoding API
 (https://nominatim.openstreetmap.org). No API key needed, but their
@@ -40,6 +44,7 @@ rather than a geocoding shortfall.
 """
 
 import json
+import re
 import sys
 import time
 import urllib.parse
@@ -83,38 +88,34 @@ def _search(params):
         return json.loads(resp.read().decode("utf-8"))
 
 
-def geocode(city, country_code):
-    structured_params = {
-        "city": city,
-        "countrycodes": country_code.lower(),
-        "format": "json",
-        "limit": 1,
-    }
-    try:
-        results = _search(structured_params)
-    except Exception as e:
-        print(f"  error geocoding {city}, {country_code}: {e}", file=sys.stderr)
-        return None
+def pick_settlement(city, results):
+    """Chooses among Nominatim's results: its first one, unless that's a
+    village or smaller and a town/city has the same name -- shows are far
+    likelier to be in Vitrolles near Marseille than in the hamlet of
+    Vitrolles in the Alps. Streets, parks, churches etc. never count, a
+    country-level marker beats a point in the wrong town."""
+    places = [r for r in results if r.get("class") == "place"
+              or (r.get("class") == "boundary" and r.get("type") == "administrative")]
+    if not places or places[0].get("addresstype") in ("city", "town"):
+        return places[0] if places else None
+    same_name = re.compile(re.escape(city) + r"\b", re.I)
+    for r in places:
+        if r.get("addresstype") in ("city", "town") and same_name.match(r.get("display_name", "")):
+            return r
+    return places[0]
 
-    if not results:
+
+def geocode(city, country_code):
+    """Returns the matched place, or None if nothing fits. Network errors are
+    left to the caller, they don't mean the city is unknown."""
+    params = {"countrycodes": country_code.lower(), "format": "json", "limit": 10}
+    place = pick_settlement(city, _search({"city": city, **params}))
+    if not place:
         # structured search only recognizes official city-level places --
         # fall back to free-text search for villages/districts it misses
         time.sleep(REQUEST_DELAY)
-        freetext_params = {
-            "q": city,
-            "countrycodes": country_code.lower(),
-            "format": "json",
-            "limit": 1,
-        }
-        try:
-            results = _search(freetext_params)
-        except Exception as e:
-            print(f"  error geocoding {city}, {country_code} (fallback): {e}", file=sys.stderr)
-            return None
-
-    if not results:
-        return None
-    return {"lat": float(results[0]["lat"]), "lon": float(results[0]["lon"])}
+        place = pick_settlement(city, _search({"q": city, **params}))
+    return place
 
 
 def main():
@@ -123,7 +124,7 @@ def main():
 
     coords = load_coordinates()
     found_count = 0
-    missing = []
+    missing, failed = [], []
 
     for i, (city, country) in enumerate(unique_cities, 1):
         key = coord_key(city, country)
@@ -131,9 +132,16 @@ def main():
             continue
 
         print(f"[{i}/{len(unique_cities)}] {city}, {country}")
-        result = geocode(city, country)
-        if result:
-            coords[key] = result
+        try:
+            place = geocode(city, country)
+        except Exception as e:
+            failed.append(key)
+            print(f"  lookup failed: {e}", file=sys.stderr)
+            time.sleep(REQUEST_DELAY)
+            continue
+        if place:
+            coords[key] = {"lat": float(place["lat"]), "lon": float(place["lon"])}
+            print(f"  -> {place.get('display_name', '')}")
             found_count += 1
         else:
             missing.append(key)
@@ -144,7 +152,9 @@ def main():
 
     print(f"\nDone. {found_count} new cities geocoded, {len(coords)} total in {COORDINATES_JSON}.")
     if missing:
-        print(f"{len(missing)} not found (left for manual review): {', '.join(missing)}")
+        print(f"{len(missing)} not found (need a manual entry): {', '.join(missing)}")
+    if failed:
+        print(f"{len(failed)} lookups failed (tried again next run): {', '.join(failed)}")
 
 
 if __name__ == "__main__":

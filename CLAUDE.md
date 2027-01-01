@@ -38,8 +38,8 @@ see each script's own docstring) or derives its own credential internally
 
 **Full scrape pipeline**: `python run_scrapers.py` -- runs every free
 source, then the paid one (`scrape_bandsintown.py`, costs real money per
-run via Apify), then resolves cross-source duplicates, tags priority, and
-fills in flight info. This is the normal way to refresh `shows.json`; see
+run via Apify), then resolves cross-source duplicates, tags priority, fills
+in flight info, and looks up map coordinates for new cities. This is the normal way to refresh `shows.json`; see
 `run_scrapers.py`'s own docstring for the exact ordering rationale. Every
 run's full console output is also saved to `logs/run_scrapers_<timestamp>.log`
 (gitignored) via `shows_common.tee_stdout_to_log()`, so it's still
@@ -64,9 +64,12 @@ disbanded/deceased status, independent of the scrape pipeline -- run it
 occasionally, not on every scrape (it re-queries every artist each run, so
 it's a ~15-20 minute pass, not a cheap one).
 
-**`geocode_cities.py` / `geocode_countries.py`**: standalone, only need
-rerunning when a scrape adds a city/country not already cached in
-`city_coordinates.json` / `country_coordinates.json` (used by the map view).
+**`geocode_cities.py`**: adds coordinates for cities not yet in
+`city_coordinates.json` (used by the map view). `run_scrapers.py` runs it last;
+only needed by hand after running a single scraper. Fix a wrong match by
+editing that file. **`geocode_countries.py`**: same for
+`country_coordinates.json`, but standalone -- rerun it if a scrape adds a new
+country.
 
 **The frontend**: no build step. Serve the repo root and open `index.html`
 -- e.g. `python -m http.server 8000` (matches the `gigapp-static` launch
@@ -76,9 +79,9 @@ config in `.claude/launch.json`).
 against the schema/vocabulary the rest of the project assumes (run it
 after hand-editing `artists.csv` -- it catches exactly the kind of
 cross-column mistake that's happened before). `python -m unittest
-test_shows_common.py test_sync_artists.py` runs unit tests for the
-dedup/matching logic in `shows_common.py` and the artist sync. Neither makes
-network calls.
+test_shows_common.py test_sync_artists.py test_geocode_cities.py` runs unit
+tests for the dedup/matching logic in `shows_common.py`, the artist sync and
+the city lookup. Neither makes network calls.
 
 ## Data model
 

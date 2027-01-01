@@ -1,6 +1,7 @@
 """
 Runs every source scraper in a fixed priority order -- free sources first,
-paid sources last -- then flight enrichment. Paid sources cost real money
+paid sources last -- then flight enrichment and map coordinates for new
+cities. Paid sources cost real money
 per run (e.g. scrape_bandsintown.py via Apify), so they should only run
 after the free ones have already found what they can; this also means a
 paid run's dedup step benefits from the free sources' results already
@@ -23,6 +24,7 @@ import scrape_spotify
 import scrape_bandsintown
 import shows_common as common
 import enrich_flights
+import geocode_cities
 
 FREE_SCRAPERS = [
     scrape_ticketmaster,
@@ -78,6 +80,13 @@ def main():
 
     print(f"\n==== enrich_flights ====")
     enrich_flights.main()
+
+    print(f"\n==== geocode_cities ====")
+    try:
+        geocode_cities.main()
+    except Exception as e:
+        # only affects the map, and shows.json is already saved
+        print(f"geocode_cities failed: {e}", file=sys.stderr)
 
 
 if __name__ == "__main__":

@@ -107,11 +107,11 @@ jobs:
           from: gigApp bot <${{ secrets.SMTP_USERNAME }}>
           html_body: file://new_shows.txt
 
-      - name: Commit and push updated shows.json and artists.csv
+      - name: Commit and push updated data
         if: steps.parity.outputs.run == 'true'
         run: |
           git config user.name "gigapp-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add shows.json artists.csv
+          git add shows.json artists.csv city_coordinates.json
           git diff --cached --quiet || git commit -m "Automated biweekly scrape run"
           git push
